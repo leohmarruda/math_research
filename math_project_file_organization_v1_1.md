@@ -1,4 +1,6 @@
-# Organizing a mathematical research project
+# Organizing a mathematical research project (v1.1)
+
+*v1.1, 2026-11-10: added §8 on where research-policy records live; the maintenance routine is now §9. v1.0 had no §8.*
 
 This is a reusable convention for projects that combine mathematical writing, exploratory notes, computation, external sources, and review. Adapt the directory names to the size of the project. The governing rule is that a new collaborator should be able to find the current claim, its proof, its evidence, its open gaps, and earlier versions without guessing which file is authoritative.
 
@@ -81,6 +83,21 @@ For a significant reorganization:
 
 Use Git or a backup before broad moves. A generated inventory must state its inclusion rules and should exclude itself; otherwise its own hash is self-referential. Do not present an old manifest as current after later edits.
 
-## 8. A light maintenance routine
+## 8. Where research-policy records live
+
+If the project follows a research strategy that uses probe cards, path cards, review notes, claim entries and a dashboard, keep them in the existing folders rather than adding new ones:
+
+| Record | Home |
+| --- | --- |
+| Dashboard (active modes, targets, next actions, budgets) | `ROADMAP.md` |
+| Claim entries and their status, scope and review evidence | `STATUS.md` |
+| Probe cards, deep-path cards, review notes, concept or exploration records | `notes/<line>/`, named by topic and date (for example `probe_corner_case_2026-11-10.md`) |
+| Pilot pre-registration, end assessment and policy logs | `reports/pilot_<n>/` |
+| Computation records (statement, scope, method, command, output) | script in `scripts/`, result in `data/`, explanation in `notes/` or `reports/` (§4) |
+| Material sent for review | `deliverables/`, frozen (§5) |
+
+Claim status words in `STATUS.md` should match the strategy's: conjecture, argument with named gaps, complete claimed proof, refuted, plus "conditional" and "observed" where they apply.
+
+## 9. A light maintenance routine
 
 At the end of a substantial research session, update the current status and roadmap only if the conclusion or priority changed. Promote useful notes and results from temporary work. At a review milestone, freeze a packet. Periodically check for stale links, duplicate delivery folders, superseded drafts still marked current, and inventory drift. Stop organizing when a reader can reliably answer what is current and reproduce the important claims.
