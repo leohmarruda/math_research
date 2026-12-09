@@ -1,6 +1,6 @@
 # A general strategy for mathematical research
 
-*Version 1.7, 2026-11-10. Covers problem solving, theory building, and exploratory research. A research operating policy, not a validated predictor of mathematical breakthroughs. Changes are listed in §12. Pilot, rule register, pilot templates, version history and Appendix A are in `math_research_strategy_evaluation_v1_7.md`.*
+*Version 1.8, 2026-12-09. Covers problem solving, theory building, and exploratory research. A research operating policy, not a validated predictor of mathematical breakthroughs. Changes are listed in §12. Pilot, rule register, pilot templates, version history and Appendix A are in `math_research_strategy_evaluation_v1_8.md`.*
 
 **Purpose:** spend limited research effort on consequential, checkable mathematical progress: solving problems, developing useful concepts and theories, and discovering which questions and structures deserve further work. Preserve room for difficult, unconventional ideas and for exploration whose conclusions cannot be predicted in advance.
 
@@ -12,7 +12,15 @@
 
 All operating defaults, budgets and decision rules are **(~), unsourced design choices** unless stated otherwise: not shown false, but not shown effective. Definitions and templates are conventions. §10.4 lists each rule's basis and what would count against it.
 
-**Scope:** one researcher or a small team, possibly using AI and computation. External review is valuable for consequential claims; lack of a reviewer does not prohibit exploration, but remains visible in review status. The optional formal policy pilot (§10.3) has additional reviewer requirements. Adjust the policy to expertise, resources, research mode, and goals.
+**Scope:** one researcher or a small team, possibly using AI and computation. Lack of a reviewer does not prohibit exploration, but remains visible in review status. The optional formal policy pilot (§10.3) has additional reviewer requirements. Adjust the policy to expertise, resources, research mode, and goals.
+
+**Working premise on expert attention (v1.8):** (~) Experts' review attention is currently saturated by AI-assisted claims, so an unsolicited request for review, or for a judgment on whether a result is known, will usually be declined whatever the result's merit. The premise is adopted from direct experience, not measured; fields and venues differ. Consequences used throughout this version:
+
+- the researcher owns the novelty screen (§4) and the first layers of verification (§8.5); experts are not asked to perform either;
+- external review is a scarce resource, requested only when a §8.6 trigger holds, through channels where reviewing is someone's role, with a packet that keeps the reviewer's effort small;
+- checked results are disseminated without waiting for review, labeled with their actual review evidence (§8.6).
+
+Revisit the premise when a target field or venue opens a channel for AI-assisted work, when formal proofs become accepted evidence there, or when a §8.6 request is answered on its merits.
 
 ## 0. The operating checklist
 
@@ -24,7 +32,7 @@ Use this section during work. Consult later sections when a decision needs more 
    - the closest comparison;
    - the available effort.
 2. **Locate the uncertainty.** Is the immediate obstacle truth, proof, novelty, definition choice, the right question, the applicability of a tool, or insufficient understanding?
-3. **Map only enough to choose the next action.** Record relevant results, candidate definitions, contrasting examples, reductions, observations, and known failures. Mark provisional entries.
+3. **Map only enough to choose the next action.** Record relevant results, candidate definitions, contrasting examples, reductions, observations, and known failures. Mark provisional entries. Before substantial commitment, run the novelty and value screen (§4.1).
 4. **Choose a small portfolio.** Normally:
    - one deep path;
    - a bounded probe queue;
@@ -41,6 +49,7 @@ Use this section during work. Consult later sections when a decision needs more 
    - Save the mathematical finding, its scope, its uncertainty and the next action.
    - Update only the affected map entries.
    - Use the short probe card; add detail only when dependency, resource, or review needs justify it (§9.3).
+9. **Verify and disseminate in proportion (§8.5–§8.6).** Before a claim leaves private status, run the self-verification ladder on its critical steps, then publish it with its actual review evidence. Request external review only when a §8.6 trigger holds.
 
 **Terms used below:**
 
@@ -225,11 +234,15 @@ Use these verdicts:
 
 Never use "clear" to imply that a finite search certifies originality.
 
+**Value screen (v1.8).** Alongside novelty, record who posed the question or would use the answer: a named problem or conjecture in the literature, a dependency in someone's program, or none found. "None found" does not forbid the work, since learning and exploration are legitimate objectives, but it caps dissemination: such results are published with status labels and are not submitted for external review unless another §8.6 trigger holds.
+
+**Novelty report.** Before any external share, write a short report (§11.9): the exact statement searched, the sources checked and what each covers, a verdict per source, the overall verdict in the wording above, and the limits of the search (inaccessible databases, unindexed or non-English work, search date). Under the working premise (Scope), the report replaces asking an expert whether the result is known.
+
 ### 4.2 Investment should reflect unresolved risk
 
 An inaccessible source does not automatically prohibit all work. A bounded probe is permitted if it is inexpensive, or if it would remain useful even when the result turns out to be known. Before costly deepening, identify how the uncertainty will be reduced, or explicitly justify the risk.
 
-Before making a novelty claim, refresh the comparison and disclose any unresolved overlap. Expert feedback is a valuable supplement, but neither a guarantee nor universally the best search method.
+Before making a novelty claim, refresh the comparison and disclose any unresolved overlap. Expert feedback is a valuable supplement, but neither a guarantee nor universally the best search method. Under the working premise, attach the novelty report to any expert contact instead of asking the expert to perform the search.
 
 ### 4.3 Monitor selectively
 
@@ -483,10 +496,10 @@ For each significant claim, maintain:
 | Mathematical status | Conjecture; argument with named gaps; complete claimed proof; refuted |
 | Concept status, when relevant | Provisional definition; revised definition; fixed convention; proved relation to another definition |
 | Observation status, when relevant | Exact example; bounded exhaustive result; sampled pattern; numerical indication; unresolved interpretation |
-| Review evidence | Self-check; independent reconstruction; specialist review; formally checked scope |
+| Review evidence | Self-check; statement audit; adversarial audit (model families and rounds); computational check (scope); formally checked scope (which steps); independent human reconstruction; specialist review |
 | Novelty status | Unsearched; overlap unresolved; comparison completed |
 | Computational role | Exploration; exact finite check; certified certificate; formal proof component |
-| Dissemination | Private; shared draft; preprint; published |
+| Dissemination | Private; public repository with status banner; archived release with DOI; preprint server; submitted; published |
 
 (+) Publication and correctness are different dimensions. Formal verification also requires checking that the formal statement matches the intended theorem, and identifying the assumptions and trusted components.
 
@@ -516,7 +529,45 @@ Passing many checks does not substitute for establishing coverage and soundness.
 
 ### 8.4 Review packets
 
-Prepare one precise statement, its proof, a dependency list, a comparison with prior work and explicit questions for the reviewer. Formalize when the expected benefit justifies the cost. Prioritize stable, critical lemmas rather than formalizing every exploratory result.
+Prepare one precise statement, its proof, a dependency list, a comparison with prior work and explicit questions for the reviewer. Under the working premise, also attach the novelty report (§11.9), the verification table (§8.5) and the status banner (§11.10), and ask one exact question: the packet should let a reviewer decide within minutes whether to engage. Formalize when the expected benefit justifies the cost, in the risk-first order of §8.5, rather than formalizing every exploratory result.
+
+### 8.5 Self-produced verification ladder
+
+Under the working premise (Scope), the first layers of verification are the researcher's job. Apply them to claims that will be shared or that other work depends on (§8.2), in this order. Each layer catches different errors; none substitutes for a later one.
+
+1. **Statement audit.** Compare the theorem as stated with the title, the abstract and any claim to settle a named problem: quantifiers, genericity conditions, hidden or conditional hypotheses, and whether the proof establishes the stated theorem or a weaker one. (~) This is a frequent failure of AI-assisted manuscripts and the cheapest to check.
+2. **Adversarial audit.** Give a reviewer agent the full proof and its dependencies, without persuasive framing, and ask it to find a counterexample, a gap or an unjustified step (§9.2). Audit each critical step separately and the whole manuscript once. Log every objection and its resolution (fixed, rebutted with an argument, or open) in an audit log (§11.8). Fix the stop rule before the first round; default: two consecutive clean rounds after the last substantive change, by reviewers from at least two model families. (~) Same-family reviewers share blind spots; different families reduce the correlation without removing it. Record the result as "adversarial audit", never as independent verification.
+3. **Computational checks.** Symbolic verification of identities and estimates; counterexample searches over random, degenerate and adversarial inputs, with their scope reported (§6, §8.3).
+4. **Formalization, risk first.** Formalize the step trusted least, not the step easiest to formalize. (~) Formalizing routine algebra while limits, compactness, genericity or gluing arguments stay informal adds little evidence and can mislead readers. Publish a **verification table** classifying every step of the main proof as formally checked (with a statement-fidelity note, §8.1), computationally checked (scope), audited only, or unchecked. A complete formal proof reduces what an outside reader must check to the formal statement and the trusted base; it is the only layer here that removes the need to trust the author.
+5. **Author vouching gate.** (~) Before a claim leaves private status, the researcher should be able to state its core mechanism in a paragraph and defend the weakest step in the verification table. If not, publish it labeled "AI-generated argument, not vouched for by the author", or hold it.
+
+Completing the ladder is process evidence, not proof of correctness (§6.1). Record which layers ran and what each found. An error later found by a reader in a step the table marked as checked counts against the ladder (§10.4).
+
+### 8.6 Dissemination and external review
+
+Checked results need not wait for reviewers who may never come, and unreviewed claims must not look reviewed. Each rung requires the previous ones.
+
+| Rung | Requirement | Purpose |
+| --- | --- | --- |
+| Private | — | Work in progress |
+| Public repository | Status banner (§11.10), AI-use statement, verification table, novelty report, known weak points, open issue tracker | Availability, timestamp, invitation to unsolicited checking |
+| Archived release with DOI | Tagged release deposited in a long-term archive (for example Zenodo) | Permanent, citable version |
+| Preprint server | Endorsement where required; status and AI-use lines on the first page; the server's current policy on AI-assisted work checked | Discoverability in the field |
+| Formal review request | A trigger below holds | Specialist verification; entry into the refereed literature |
+
+**Triggers for requesting external review.** Request it when the ladder is complete through the archived release (preprint recommended) and at least one of these holds:
+
+- the result settles a problem posed by someone else in the literature, or a stated case of it;
+- someone else's work would build on it, or a recorded dependency in another program needs it;
+- it meets a criterion of significance written down in advance and checked against the novelty report, not only the researcher's impression.
+
+(~) Prefer channels where reviewing is someone's role, such as journal submission, where finding referees is the editor's job, over unsolicited personal requests. Contact an individual expert only when that person posed the problem or the result bears directly on their work: once, with the §8.4 packet, accepting a decline without follow-up pressure. Do not send unsolicited requests in volume.
+
+**Status discipline.** Outside the repository, never describe a claim as proved, solved or verified without stating its review evidence (§8.1). A result that claims to settle a named open problem carries "unrefereed" on its first page until specialist review exists.
+
+**Corrections.** Correct published errors in the repository and in a new archived version, and record the error; never silently replace a version.
+
+**Strongest objection:** self-produced verification can turn into ritual: AI audits correlated with the generating model, formalization of the safe parts, and public posting that adds unrefereed claims to the volume overwhelming experts. Responses: the statement audit and risk-first formalization target known failure points; the verification table makes unchecked steps visible; status labels and the trigger rule keep requests scarce; the working premise has a revisit condition. (-) Untested: that public posting with these labels yields more useful checking by readers than not posting.
 
 ## 9. Work allocation and AI use
 
@@ -532,7 +583,7 @@ For one researcher, start with one deep path and a small probe queue. Allocate v
 
 No fixed "most effort on consolidation" rule applies at every stage.
 
-Keep a small adversarial effort focused on the current lemma. (~) Independent checks may reduce shared blind spots, but different agents or model names do not by themselves establish independence.
+Keep a small adversarial effort focused on the current lemma. (~) Independent checks may reduce shared blind spots, but different agents or model names do not by themselves establish independence. Before dissemination, the full adversarial audit of §8.5 applies.
 
 ### 9.2 AI task contract
 
@@ -548,7 +599,7 @@ For substantial AI-assisted work, require:
 
 Do not require an exploratory AI task to invent a theorem, application, or positive result to fill a template. Require missing bridges and unsupported generalizations to be exposed. A proposed next step must name the uncertainty it addresses; continuing by default is not a research justification.
 
-For a literature reviewer, supply the target statement and hypotheses without persuasive framing. For a proof reviewer, supply the full proof and its dependencies; hiding the proof from someone asked to verify it defeats the task.
+For a literature reviewer, supply the target statement and hypotheses without persuasive framing. For a proof reviewer, supply the full proof and its dependencies; hiding the proof from someone asked to verify it defeats the task. For an adversarial auditor (§8.5), also ask for the single most likely failure point and a concrete counterexample attempt, and accept "no gap found within scope" as an answer.
 
 Record which calculations actually ran, which outputs were inspected and which sources were read. Do not describe a drafted script as an executed test.
 
@@ -585,7 +636,7 @@ Document only information that supports decisions, verification or reuse. A fail
 
 | Outcome | What to keep |
 | --- | --- |
-| Valid new result | A self-contained theorem and proof, with comparison |
+| Valid new result | A self-contained theorem and proof, with comparison; disseminated per §8.6 with status banner and verification table |
 | Useful partial result | Exact scope and a downstream use |
 | Counterexample | A checkable construction and the precise statement it refutes |
 | Method limitation | The scope of the obstruction and the ingredients that might escape it |
@@ -611,11 +662,11 @@ Separate "not achieved by the checkpoint" from "mathematically impossible", and 
 
 ### 10.3 Bounded prospective pilot
 
-Moved to `math_research_strategy_evaluation_v1_7.md` (same section number). Optional policy evaluation, needed only when evaluating the strategy itself (§9.3). Lightweight and accountable research do not require it.
+Moved to `math_research_strategy_evaluation_v1_8.md` (same section number). Optional policy evaluation, needed only when evaluating the strategy itself (§9.3). Lightweight and accountable research do not require it.
 
 ### 10.4 Rule register
 
-Moved to `math_research_strategy_evaluation_v1_7.md` (same section number). The basis of each rule and what would count against it in a pilot.
+Moved to `math_research_strategy_evaluation_v1_8.md` (same section number). The basis of each rule and what would count against it in a pilot.
 
 ## 11. Templates
 
@@ -694,11 +745,11 @@ Moved to `math_research_strategy_evaluation_v1_7.md` (same section number). The 
 
 ### 11.5 Pilot pre-registration block
 
-Moved to `math_research_strategy_evaluation_v1_7.md` (same section number). Template for the pilot (§10.3).
+Moved to `math_research_strategy_evaluation_v1_8.md` (same section number). Template for the pilot (§10.3).
 
 ### 11.6 Pilot end assessment
 
-Moved to `math_research_strategy_evaluation_v1_7.md` (same section number). Template for the pilot (§10.3).
+Moved to `math_research_strategy_evaluation_v1_8.md` (same section number). Template for the pilot (§10.3).
 
 ### 11.7 Optional concept / exploration record
 
@@ -715,16 +766,50 @@ Use only when the probe or path card does not already hold this information.
 - Retain / revise / merge / split / park; rationale, budget, and reentry trigger:
 ```
 
+### 11.8 Adversarial audit log
+
+```markdown
+## Adversarial audit: <claim ID or manuscript>, <version or commit>
+- Stop rule (fixed before round 1):
+- Round <n>: date; reviewer (model, family); scope (step / whole); instruction used
+  - Objection <k>: location; content; severity (fatal / gap / presentation)
+  - Resolution: fixed (commit) / rebutted (argument) / open
+- Consecutive clean rounds since the last substantive change:
+- Open objections carried into the status banner:
+```
+
+### 11.9 Novelty report
+
+```markdown
+## Novelty report: <claim>, search date <date>
+- Exact statement searched:
+- Value screen: who posed it / who would use it (§4.1):
+- Sources checked: source; what it covers; verdict per source
+- Searches run (queries, databases, citation trails):
+- Overall verdict (§4.1 wording); closest work and proposed difference:
+- Limits: inaccessible databases, unindexed or non-English work, date:
+```
+
+### 11.10 Status banner
+
+```markdown
+**Status:** <unrefereed candidate proof / exploratory finding / ...>; review evidence: <§8.1 entries>.
+**AI use:** <which systems did what; what the author checked personally>.
+**Verification:** <link to verification table>; formally checked: <steps>; unchecked: <steps>.
+**Novelty:** <§4.1 verdict>, search dated <date>; report: <link>.
+**Known weak points:** <list>; report problems at <issue tracker>.
+```
+
 ## 12. Revision notes and sources
 
 ### Changes
 
-Current and previous issue only. The full version history is in `math_research_strategy_evaluation_v1_7.md`.
+Current and previous issue only. The full version history is in `math_research_strategy_evaluation_v1_8.md`.
 
 | Version | Main changes |
 | --- | --- |
+| v1.8 (2026-12-09) | Working premise that expert review attention is saturated by AI-assisted claims, with consequences and a revisit condition (Scope). Checklist step 9. Value screen and novelty report (§4.1–§4.2). Review-evidence and dissemination entries expanded (§8.1); review packet extended (§8.4). New §8.5 self-produced verification ladder (statement audit, adversarial audit with stop rule, computational checks, risk-first formalization with verification table, author vouching gate) and §8.6 dissemination ladder with review triggers, status discipline and corrections. Adversarial-auditor contract (§9.2). Templates §11.8–§11.10. Existing section numbers unchanged. |
 | v1.7 (2026-11-10) | Split into a core file (§0–§9, working templates, sources) and an evaluation file (pilot, rule register, pilot templates, version history, Appendix A); section numbers unchanged, stubs left in the core. Rule clarifications: probe card has six setup fields plus completion fields; revise keeps the miss count on the same path, and only a material change of method family or target starts a new path (§7.3, B1); rerun never combines with simplify or amend, which take precedence; pilot freeze allows logged deviations, and inconclusive items block "retain unchanged"; F10 marker added to pre-registration; rule register scope stated; unavailable backtest files flagged in A.6; probe-review cap default stated; A.7 cases relabelled and one computation-heavy case added; "A1–A7" replaced by a pointer to the v1.1 row; glossary added to §0. |
-| v1.6 (2026-10-29) | Broadened purpose and checklist to problem solving, theory building, and exploration. Added mode transitions, theory/exploration contracts, concept maps, novelty screening for evolving questions, completion/finding separation, generalization checkpoints, and framework maturity review. Lightweight documentation is now the default; B1–B2 forecast/count machinery is an explicitly selected accountable profile, and the pilot is optional policy evaluation. Added mode-specific verification, AI contracts, templates, and pilot failure modes F12–F14. Sources and historical appendix retained without new verification; no claim that this policy is validated. |
 
 As of v1.7 the strategy is split into this core file (§0–§9, working templates, sources) and the evaluation file (pilot, rule register, pilot templates, history, Appendix A). Section numbers are unchanged; moved sections remain as stubs here.
 
@@ -740,4 +825,4 @@ Checked during v1.2, not re-browsed since. They support only the narrow points a
 
 ## Appendix A. Retrospective review protocol
 
-Moved to `math_research_strategy_evaluation_v1_7.md` (same section numbers, A.1–A.9). It is an optional protocol for retrospective review of the policy, not part of ordinary research.
+Moved to `math_research_strategy_evaluation_v1_8.md` (same section numbers, A.1–A.9). It is an optional protocol for retrospective review of the policy, not part of ordinary research.

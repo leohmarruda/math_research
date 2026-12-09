@@ -1,6 +1,6 @@
 # Evaluating the mathematical research strategy
 
-*Companion to `math_research_strategy_v1_7.md` (the core strategy). Version 1.7, 2026-11-10. Optional: this file is needed only to evaluate or tune the strategy itself, not to do mathematics. Section numbers match the core file; references such as §7.5, §8.3 or §9.3 point to the core file, and §10.3 to §10.4, §11.5, §11.6, §12 and Appendix A are here.*
+*Companion to `math_research_strategy_v1_8.md` (the core strategy). Version 1.8, 2026-12-09. Optional: this file is needed only to evaluate or tune the strategy itself, not to do mathematics. Section numbers match the core file; references such as §7.5, §8.3 or §9.3 point to the core file, and §10.3 to §10.4, §11.5, §11.6, §12 and Appendix A are here.*
 
 ## 10. Harvest and assess the policy itself (continued)
 
@@ -75,6 +75,9 @@ The basis of the main rules, and what would count against each in the pilot. Rul
 | Documentation profiles and allowance (§9.3) | (~) Design | F1, F2, F14 |
 | Modes and theory/exploration contracts (§1.1–1.3) | (~) Design; (+) distinction between definitions, examples, and general claims | F12, F13, F14 |
 | Completion/finding separation and generalization checkpoint (§6.1) | (~) Design; (+) protocol completion does not imply a mathematical conclusion | F12, F13, F14 |
+| Working premise on expert attention (Scope) | (~) Adopted from direct experience; not measured | A §8.6 request answered on its merits, or a venue channel for AI-assisted work, triggers revisiting the premise (not a pilot failure) |
+| Self-verification ladder (§8.5) | (~) Design; (+) formal statements must match the intended theorem [S3] | F1; F13 (audits or formalization of safe steps reported as verification); a critical error later found by a reader in a step the verification table marked as checked |
+| Dissemination ladder and review triggers (§8.6) | (~) Design under the working premise | Review requested without a trigger; a result meeting a trigger left unrequested without a recorded reason; F1 |
 
 ## 11. Templates (continued)
 
@@ -82,7 +85,7 @@ The basis of the main rules, and what would count against each in the pilot. Rul
 
 ```markdown
 ## Pilot pre-registration
-- Policy version frozen: v1.7; start date; pilot number in sequence (maximum 3):
+- Policy version frozen: v1.8; start date; pilot number in sequence (maximum 3):
 - Operator; pilot reviewer(s); mathematical reviewer(s), if different:
 - F3 judge (domain-competent), or "none — F3 unassessable":
 - Program (long-horizon); research modes and scored target types; probe queue:
@@ -130,6 +133,7 @@ The basis of the main rules, and what would count against each in the pilot. Rul
 
 | Version | Main changes |
 | --- | --- |
+| v1.8 (2026-12-09) | Working premise that expert review attention is saturated by AI-assisted claims, with consequences and a revisit condition (Scope). Checklist step 9. Value screen and novelty report (§4.1–§4.2). Review-evidence and dissemination entries expanded (§8.1); review packet extended (§8.4). New §8.5 self-produced verification ladder (statement audit, adversarial audit with stop rule, computational checks, risk-first formalization with verification table, author vouching gate) and §8.6 dissemination ladder with review triggers, status discipline and corrections. Adversarial-auditor contract (§9.2). Templates §11.8–§11.10. Existing section numbers unchanged. Rule register: three entries added. |
 | v1.7 (2026-11-10) | Split into a core file (§0–§9, working templates, sources) and an evaluation file (pilot, rule register, pilot templates, version history, Appendix A); section numbers unchanged, stubs left in the core. Rule clarifications: probe card has six setup fields plus completion fields; revise keeps the miss count on the same path, and only a material change of method family or target starts a new path (§7.3, B1); rerun never combines with simplify or amend, which take precedence; pilot freeze allows logged deviations, and inconclusive items block "retain unchanged"; F10 marker added to pre-registration; rule register scope stated; unavailable backtest files flagged in A.6; probe-review cap default stated; A.7 cases relabelled and one computation-heavy case added; "A1–A7" replaced by a pointer to the v1.1 row; glossary added to §0. |
 | v1.6 (2026-10-29) | Broadened purpose and checklist to problem solving, theory building, and exploration. Added mode transitions, theory/exploration contracts, concept maps, novelty screening for evolving questions, completion/finding separation, generalization checkpoints, and framework maturity review. Lightweight documentation is now the default; B1–B2 forecast/count machinery is an explicitly selected accountable profile, and the pilot is optional policy evaluation. Added mode-specific verification, AI contracts, templates, and pilot failure modes F12–F14. Sources and historical appendix retained without new verification; no claim that this policy is validated. |
 | v1.5.1 | Exhaustive checkpoint classes ("stopped on evidence" added; "not attempted" must be pre-dated; "missed" residual). F11 added. Named domain-competent F3 judge. B3 aligned with F10. At most three pilots. The condensed edition itself only shortened wording; the changes above are the rule changes. |
