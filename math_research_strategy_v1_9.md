@@ -646,7 +646,7 @@ Document only information that supports decisions, verification or reuse. A fail
 
 1. Check `STATUS.md`, `ROADMAP.md` and the claims they cite against each other, and resolve inconsistencies or flag them.
 2. Re-rank the priorities on current evidence and apply B4 to the top item, so that a new session does not simply inherit the last session's order.
-3. Reorganize files following the light maintenance routine of the file-organization convention (its §9): promote useful notes, mark or archive superseded drafts, fix stale links, and remove duplicates. Record changes only, stay within the overhead allowance, and never edit a frozen packet.
+3. Reorganize files following the light maintenance routine of the file-organization convention (v1.2, its §9): promote useful notes, mark or archive superseded drafts, fix stale links, and remove duplicates. Record changes only, stay within the overhead allowance, and never edit a frozen packet.
 
 Then start the run.
 
@@ -670,7 +670,7 @@ Then start the run.
 - **S5 Run budget:** the budget the researcher set for the run is spent. Without one, only S7, S8 and the recorded path budgets limit the run.
 - **S6 Blocked:** the work needs an input the agent cannot obtain (a source, a tool, another model, a decision), and no independent increment remains; or the governing documents conflict in a way that changes the next action.
 - **S7 Output limit:** the current response is about to be cut off. Stop at the last completed closing point, with the increment to resume.
-- **S8 Session too long:** (~) the conversation has grown long enough that earlier definitions, claim IDs or decisions may no longer be recalled exactly, for example after about eight cycles, or when the researcher has had to supply material again. At the next closing point, bring the records up to date and write a **session handoff**: the files to attach, the increment to resume, and open assumptions and escalations. Then recommend starting a new session.
+- **S8 Session too long:** (~) the conversation has grown long enough that earlier definitions, claim IDs or decisions may no longer be recalled exactly, for example after about eight cycles, or when the researcher has had to supply material again. At the next closing point, bring the records up to date and write a **session handoff** (`HANDOFF.md` under the file-organization convention): the files to attach, the increment to resume, and open assumptions and escalations. Then recommend starting a new session.
 
 A blocked path is parked with a reentry trigger (§7.3), and the run continues on the best independent item. Mode changes within a run follow §1.1 and never erase an unmet checkpoint.
 

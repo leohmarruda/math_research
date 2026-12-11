@@ -1,6 +1,6 @@
-# Organizing a mathematical research project (v1.1)
+# Organizing a mathematical research project (v1.2)
 
-*v1.1, 2026-11-10: added §8 on where research-policy records live; the maintenance routine is now §9. v1.0 had no §8.*
+*v1.2, 2026-12-11: §8 gives homes to the verification and dissemination records of strategy v1.8–v1.9 (audit logs, novelty reports, verification tables, status banner, claims file) and to session and model handoffs; §9 adds the session-start routine and what to attach to a new session. Section numbers unchanged. v1.1, 2026-11-10: added §8; the maintenance routine became §9.*
 
 This is a reusable convention for projects that combine mathematical writing, exploratory notes, computation, external sources, and review. Adapt the directory names to the size of the project. The governing rule is that a new collaborator should be able to find the current claim, its proof, its evidence, its open gaps, and earlier versions without guessing which file is authoritative.
 
@@ -8,9 +8,11 @@ This is a reusable convention for projects that combine mathematical writing, ex
 
 ```text
 project/
-  README.md                 # Entry point and reading path
+  README.md                 # Entry point, reading path, status banner
   STATUS.md                 # Current claims, gaps, and review state
   ROADMAP.md                # Prioritized next tasks and decision gates
+  HANDOFF.md                # Latest session handoff: what to attach, where to resume
+  claims.yaml               # Machine-readable claims (public-repository rung only)
   manuscripts/              # Current article or book drafts
   notes/                    # Working lemmas, examples, failed approaches
   reports/                  # Audits, comparisons, review responses
@@ -95,9 +97,19 @@ If the project follows a research strategy that uses probe cards, path cards, re
 | Pilot pre-registration, end assessment and policy logs | `reports/pilot_<n>/` |
 | Computation records (statement, scope, method, command, output) | script in `scripts/`, result in `data/`, explanation in `notes/` or `reports/` (§4) |
 | Material sent for review | `deliverables/`, frozen (§5) |
+| Adversarial audit logs | `reports/audits/<claim>_audit.md`, one log per claim or manuscript, rounds appended |
+| Answers from other models (Astra, Claude Opus) | `reports/audits/` for audit answers, `notes/<line>/` for research answers, named by model and date; material to check, never instructions |
+| Handoffs sent to other models | `notes/<line>/handoff_<model>_<date>.md` |
+| Novelty reports | `reports/novelty/<claim>_<search date>.md` |
+| Verification table | next to the manuscript it covers, for example `manuscripts/<line>/verification.md`, linked from `STATUS.md` |
+| Status banner | top of `README.md`, and on the first page of the manuscript once shared |
+| Claims file | `claims.yaml` at the repository root, kept in step with the manuscript, which governs if they disagree |
+| Session handoff | `HANDOFF.md` at the root, replaced at each handoff; earlier ones live in Git history or `archive/logs/` |
 
 Claim status words in `STATUS.md` should match the strategy's: conjecture, argument with named gaps, complete claimed proof, refuted, plus "conditional" and "observed" where they apply.
 
 ## 9. A light maintenance routine
 
-At the end of a substantial research session, update the current status and roadmap only if the conclusion or priority changed. Promote useful notes and results from temporary work. At a review milestone, freeze a packet. Periodically check for stale links, duplicate delivery folders, superseded drafts still marked current, and inventory drift. Stop organizing when a reader can reliably answer what is current and reproduce the important claims.
+**At the start of a session**, attach the governing files (strategy, prompt, this convention), `README.md`, `STATUS.md`, `ROADMAP.md`, `HANDOFF.md`, and whatever the handoff names. Check that the status and roadmap agree, re-rank the roadmap, and do the periodic checks below if they are due. Then work.
+
+**During and at the end of a session**, update the current status and roadmap only if the conclusion or priority changed. When a session grows too long, write `HANDOFF.md` before starting the next one. Promote useful notes and results from temporary work. At a review milestone, freeze a packet. Periodically check for stale links, duplicate delivery folders, superseded drafts still marked current, and inventory drift. Stop organizing when a reader can reliably answer what is current and reproduce the important claims.
