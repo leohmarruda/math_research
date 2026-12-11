@@ -1,6 +1,6 @@
 # Evaluating the mathematical research strategy
 
-*Companion to `math_research_strategy_v1_8_1.md` (the core strategy). Version 1.8.1, 2026-12-09. Optional: this file is needed only to evaluate or tune the strategy itself, not to do mathematics. Section numbers match the core file; references such as §7.5, §8.3 or §9.3 point to the core file, and §10.3 to §10.4, §11.5, §11.6, §12 and Appendix A are here.*
+*Companion to `math_research_strategy_v1_9.md` (the core strategy). Version 1.9, 2026-12-11. Optional: this file is needed only to evaluate or tune the strategy itself, not to do mathematics. Section numbers match the core file; references such as §7.5, §8.3 or §9.3 point to the core file, and §10.3 to §10.4, §11.5, §11.6, §12 and Appendix A are here.*
 
 ## 10. Harvest and assess the policy itself (continued)
 
@@ -41,12 +41,13 @@ Set the cadence from the grain of the work (§7.4). **Do not choose expectations
 | F12 | A theorem or binary verdict was forced onto genuine discovery | Predeclared mode, criteria, artifacts, and review rationale | Amend mode choice or §6.1 criteria |
 | F13 | Formalism or example volume passed as capability without demonstrated content | Theory contract, examples, consequences, and claimed progress | Amend payoff and generalization checks |
 | F14 | Process completion or mode changes concealed absent learning or erased unfavorable records | Before/after records, profile changes, findings, and resource decisions | Amend completion/finding separation or transition rules |
+| F15 | An autonomous run continued past a stop condition, or its closing-point reviews did not re-rank the roadmap when evidence warranted (§9.4) | Run reports; closing-point review records; roadmap history | Amend §9.4 stop conditions or review requirement |
 
-**End decision**, applied mechanically to the reviewer-scored table (F1–F11 plus applicable F12–F14):
+**End decision**, applied mechanically to the reviewer-scored table (F1–F11 plus applicable F12–F15):
 
 - **Retain unchanged** only if no applicable marker was crossed, F3 was assessable, and B1–B4 each fired. Any unexercised theory or exploration mode rule (added in v1.6) remains inconclusive for that mode. Any inconclusive F1–F11 item, including an unresolved reviewer–operator disagreement, also blocks this outcome.
 - **Simplify** if F1, F2 or F7 crossed.
-- **Amend a named rule** if F3–F6, F8, F9, F11, or applicable F12–F14 crossed; state the change.
+- **Amend a named rule** if F3–F6, F8, F9, F11, or applicable F12–F15 crossed; state the change.
 - **Rerun** if any of B1–B4 is inconclusive or F3 unassessable, and nothing else applies; change the cadence, program or F3 judge instead of extending.
 - **Rerun cap:** at most three pilots in total. Afterwards, record still-unexercised rules as untested and keep them as labeled (~) defaults or remove them.
 
@@ -79,6 +80,7 @@ The basis of the main rules, and what would count against each in the pilot. Rul
 | Self-verification ladder (§8.5) | (~) Design; (+) formal statements must match the intended theorem [S3] | F1; F13 (audits or formalization of safe steps reported as verification); a critical error later found by a reader in a step the verification table marked as checked |
 | Dissemination ladder and review triggers (§8.6) | (~) Design under the working premise | Review requested without a trigger; a result meeting a trigger left unrequested without a recorded reason; F1 |
 | Machine-readable records (§8.6) | (~) Design | Claims file out of step with the manuscript; a published claim cited as settled despite its recorded status; F1 |
+| Autonomous runs (§9.4) | (~) Design: fewer approval interruptions while keeping a recorded review at each closing point | F8; F15; a claim later found invalid that a run built on without a recorded self-check |
 
 ## 11. Templates (continued)
 
@@ -86,11 +88,11 @@ The basis of the main rules, and what would count against each in the pilot. Rul
 
 ```markdown
 ## Pilot pre-registration
-- Policy version frozen: v1.8.1; start date; pilot number in sequence (maximum 3):
+- Policy version frozen: v1.9; start date; pilot number in sequence (maximum 3):
 - Operator; pilot reviewer(s); mathematical reviewer(s), if different:
 - F3 judge (domain-competent), or "none — F3 unassessable":
 - Program (long-horizon); research modes and scored target types; probe queue:
-- Applicable markers F12–F14 (added in v1.6) and mode-specific assessment scope:
+- Applicable markers F12–F14 (added in v1.6), F15 (added in v1.9; applies when autonomous runs are used) and mode-specific assessment scope:
 - Window: deep-path review limit <8>; probe review cap <12>; calendar ceiling <16 weeks>; minimum deep-path reviews for B1–B2 conclusions <4>
 - Checkpoint cadence and its justification:
 - Budgets: research; verification; protected-work allowance; documentation allowance (<~10%>):
@@ -109,6 +111,7 @@ The basis of the main rules, and what would count against each in the pilot. Rul
   - F12 (if applicable):
   - F13 (if applicable):
   - F14 (if applicable):
+  - F15 (if applicable):
 - Logs kept: effort; forecasts and outcomes (all five classes, with decision dates and named evidence); rule-firing; departures; ambiguity events
 - Reviewer sign-off; date:
 ```
@@ -119,9 +122,9 @@ The basis of the main rules, and what would count against each in the pilot. Rul
 ## Pilot end assessment
 - Deep-path reviews completed; probe reviews; end trigger (reviews / budget / ceiling):
 - Protocol deviations (with preserved previous rules):
-- Reviewer scoring (made before seeing the operator's scoring), F1–F11 and applicable F12–F14: occurred / not / inconclusive / unassessable, with evidence
+- Reviewer scoring (made before seeing the operator's scoring), F1–F11 and applicable F12–F15: occurred / not / inconclusive / unassessable, with evidence
 - F3 judge and their scoring (or "unassessable"):
-- Operator scoring, F1–F11 and applicable F12–F14:
+- Operator scoring, F1–F11 and applicable F12–F15:
 - Disagreements and resolution (unresolved → inconclusive):
 - Rules fired: B1 <n>, B2 <n>, B3 <n>, B4 <n>; decisions changed by each:
 - Decision mapping applied: retain / simplify / amend <rule> / rerun — and why
@@ -134,6 +137,7 @@ The basis of the main rules, and what would count against each in the pilot. Rul
 
 | Version | Main changes |
 | --- | --- |
+| v1.9 (2026-12-11) | Autonomous runs added to the core file (§9.4), with session-start review, stop conditions S1–S8 and session handoffs. Failure mode F15 added to the pilot table, pre-registration block and end decision. Rule register: one entry added. |
 | v1.8.1 (2026-12-09) | Machine-readable records added to §8.6: claims file required at the public-repository rung, formal statements contributed to shared registries where feasible, negative results, status on every claim. Template §11.11. Rule register: one entry added. |
 | v1.8 (2026-12-09) | Working premise that expert review attention is saturated by AI-assisted claims, with consequences and a revisit condition (Scope). Checklist step 9. Value screen and novelty report (§4.1–§4.2). Review-evidence and dissemination entries expanded (§8.1); review packet extended (§8.4). New §8.5 self-produced verification ladder (statement audit, adversarial audit with stop rule, computational checks, risk-first formalization with verification table, author vouching gate) and §8.6 dissemination ladder with review triggers, status discipline and corrections. Adversarial-auditor contract (§9.2). Templates §11.8–§11.10. Existing section numbers unchanged. Rule register: three entries added. |
 | v1.7 (2026-11-10) | Split into a core file (§0–§9, working templates, sources) and an evaluation file (pilot, rule register, pilot templates, version history, Appendix A); section numbers unchanged, stubs left in the core. Rule clarifications: probe card has six setup fields plus completion fields; revise keeps the miss count on the same path, and only a material change of method family or target starts a new path (§7.3, B1); rerun never combines with simplify or amend, which take precedence; pilot freeze allows logged deviations, and inconclusive items block "retain unchanged"; F10 marker added to pre-registration; rule register scope stated; unavailable backtest files flagged in A.6; probe-review cap default stated; A.7 cases relabelled and one computation-heavy case added; "A1–A7" replaced by a pointer to the v1.1 row; glossary added to §0. |

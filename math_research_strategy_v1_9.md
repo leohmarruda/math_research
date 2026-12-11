@@ -1,6 +1,6 @@
 # A general strategy for mathematical research
 
-*Version 1.8.1, 2026-12-09. Covers problem solving, theory building, and exploratory research. A research operating policy, not a validated predictor of mathematical breakthroughs. Changes are listed in §12. Pilot, rule register, pilot templates, version history and Appendix A are in `math_research_strategy_evaluation_v1_8_1.md`.*
+*Version 1.9, 2026-12-11. Covers problem solving, theory building, and exploratory research. A research operating policy, not a validated predictor of mathematical breakthroughs. Changes are listed in §12. Pilot, rule register, pilot templates, version history and Appendix A are in `math_research_strategy_evaluation_v1_9.md`.*
 
 **Purpose:** spend limited research effort on consequential, checkable mathematical progress: solving problems, developing useful concepts and theories, and discovering which questions and structures deserve further work. Preserve room for difficult, unconventional ideas and for exploration whose conclusions cannot be predicted in advance.
 
@@ -45,6 +45,7 @@ Use this section during work. Consult later sections when a decision needs more 
    - Ask the fresh-proposal question (B4).
    - In the accountable profile, classify checkpoints under B1 and apply B2 after two consecutive counted misses.
    - Use B3 when examples, vocabulary, axioms, or formalism grow without a corresponding gain in understanding or capability.
+   - In an autonomous run (§9.4), steps 7–8 run at every closing point, and the selected increment starts without waiting for approval unless a stop condition holds.
 8. **Keep a compact record.**
    - Save the mathematical finding, its scope, its uncertainty and the next action.
    - Update only the affected map entries.
@@ -610,7 +611,7 @@ For a literature reviewer, supply the target statement and hypotheses without pe
 
 Record which calculations actually ran, which outputs were inspected and which sources were read. Do not describe a drafted script as an executed test.
 
-(~) AI agents tend to propose a next step by default. B4 applies to agent-proposed continuations exactly as to human ones. Where the accountable profile is selected, B1–B2 and checkpoint counting apply equally.
+(~) AI agents tend to propose a next step by default. B4 applies to agent-proposed continuations exactly as to human ones. In an autonomous run the agent also selects and starts that continuation; §9.4 sets the conditions. Where the accountable profile is selected, B1–B2 and checkpoint counting apply equally.
 
 ### 9.3 Lightweight governance and documentation tiers
 
@@ -636,6 +637,48 @@ Keep one dashboard listing active modes and targets, critical uncertainties or d
 Document only information that supports decisions, verification or reuse. A failed two-hour probe may need five lines, not a report.
 
 (~) Default overhead allowance: documentation and policy steps should stay below roughly 10% of research effort. Exceeding it is a signal to simplify, not to work faster.
+
+### 9.4 Autonomous runs (v1.9)
+
+(~) An AI agent may carry out several increments in a row without asking for approval between them, so that the researcher steps in only when needed. The loop relaxes no other rule. Continuing automatically is a way of carrying out decisions, not a reason for them: each continuation must pass the same review as one proposed to a person.
+
+**Session start.** When a session begins from existing records, before the first increment:
+
+1. Check `STATUS.md`, `ROADMAP.md` and the claims they cite against each other, and resolve inconsistencies or flag them.
+2. Re-rank the priorities on current evidence and apply B4 to the top item, so that a new session does not simply inherit the last session's order.
+3. Reorganize files following the light maintenance routine of the file-organization convention (its §9): promote useful notes, mark or archive superseded drafts, fix stale links, and remove duplicates. Record changes only, stay within the overhead allowance, and never edit a frozen packet.
+
+Then start the run.
+
+**Loop.** Work on the current increment until a closing point; record; review the roadmap; continue with the selected increment unless a stop condition holds.
+
+**Closing points:** a completion criterion met or an effort cap reached; decisive evidence (§7.2); a claim changing status (§8.1); a checkpoint stopped on evidence (B1); or a natural break in the mathematics, such as a lemma proved or refuted, a case family settled, or a search completed. Do not postpone a closing point to keep momentum, and do not create one mid-argument to make progress look tidy.
+
+**At each closing point:**
+
+1. Self-check new claims and record their status (§8.1); fill in the probe card's completion fields (§11.1).
+2. Update the dashboard (§9.3), normally `ROADMAP.md` and `STATUS.md`, with changes only. The overhead allowance still applies: frequent closing points call for shorter records, not more of them.
+3. Re-rank the active items on current evidence (§5). Apply B4 to the top candidate against the best alternative, including consolidate, park and close. Apply B3 when recent increments only tuned constants, examples or formalism. In accountable use, classify the checkpoint (B1) and apply B2.
+4. Record the selected increment, its reason, artifact, completion criterion and effort cap in a line or two, then start it.
+
+**Stop conditions.** The run stops and reports to the researcher only when one of these holds:
+
+- **S1 No basis:** the objective, mode or target cannot be determined from the conversation or the records (§0 step 1).
+- **S2 Leaving private status:** the next action would move a claim beyond private status, request review or contact a person (§8.6), or needs the author vouching gate (§8.5 step 5).
+- **S3 Researcher's decision:** the next action is reserved to the researcher: changing the deep path's target or primary contribution, opening or closing a deep path, changing the documentation profile, or exceeding a recorded budget (§7.4).
+- **S4 Nothing worth doing:** no increment beats parking, closing or consolidating for every active item.
+- **S5 Run budget:** the budget the researcher set for the run is spent. Without one, only S7, S8 and the recorded path budgets limit the run.
+- **S6 Blocked:** the work needs an input the agent cannot obtain (a source, a tool, another model, a decision), and no independent increment remains; or the governing documents conflict in a way that changes the next action.
+- **S7 Output limit:** the current response is about to be cut off. Stop at the last completed closing point, with the increment to resume.
+- **S8 Session too long:** (~) the conversation has grown long enough that earlier definitions, claim IDs or decisions may no longer be recalled exactly, for example after about eight cycles, or when the researcher has had to supply material again. At the next closing point, bring the records up to date and write a **session handoff**: the files to attach, the increment to resume, and open assumptions and escalations. Then recommend starting a new session.
+
+A blocked path is parked with a reentry trigger (§7.3), and the run continues on the best independent item. Mode changes within a run follow §1.1 and never erase an unmet checkpoint.
+
+**Reporting.** A run ends with a summary: increments completed, claims changed, records changed, the stop condition, and the increment to resume with. When the stop needs the researcher, ask for that one decision.
+
+**Prompt size.** (~) The operating prompt that applies this strategy must stay under 8,000 characters, ChatGPT's hard limit for instructions. Put detail in this file and keep the prompt to pointers and the rules a model must apply on every turn.
+
+**Strongest objection:** automatic continuation can turn B4 into a rubber stamp and let a long chain of unchecked claims build up between check-ins. Responses: B4 is recorded at every closing point, and uniform answers are a failure mode (F8, F15); self-check and the dependency rule (§8.2) apply within the run; actions with outside effects and decisions on the program's direction always stop it. (-) Untested: that autonomous runs give more checked progress per unit of researcher attention than step-by-step approval.
 
 ## 10. Harvest and assess the policy itself
 
@@ -669,11 +712,11 @@ Separate "not achieved by the checkpoint" from "mathematically impossible", and 
 
 ### 10.3 Bounded prospective pilot
 
-Moved to `math_research_strategy_evaluation_v1_8_1.md` (same section number). Optional policy evaluation, needed only when evaluating the strategy itself (§9.3). Lightweight and accountable research do not require it.
+Moved to `math_research_strategy_evaluation_v1_9.md` (same section number). Optional policy evaluation, needed only when evaluating the strategy itself (§9.3). Lightweight and accountable research do not require it.
 
 ### 10.4 Rule register
 
-Moved to `math_research_strategy_evaluation_v1_8_1.md` (same section number). The basis of each rule and what would count against it in a pilot.
+Moved to `math_research_strategy_evaluation_v1_9.md` (same section number). The basis of each rule and what would count against it in a pilot.
 
 ## 11. Templates
 
@@ -752,11 +795,11 @@ Moved to `math_research_strategy_evaluation_v1_8_1.md` (same section number). Th
 
 ### 11.5 Pilot pre-registration block
 
-Moved to `math_research_strategy_evaluation_v1_8_1.md` (same section number). Template for the pilot (§10.3).
+Moved to `math_research_strategy_evaluation_v1_9.md` (same section number). Template for the pilot (§10.3).
 
 ### 11.6 Pilot end assessment
 
-Moved to `math_research_strategy_evaluation_v1_8_1.md` (same section number). Template for the pilot (§10.3).
+Moved to `math_research_strategy_evaluation_v1_9.md` (same section number). Template for the pilot (§10.3).
 
 ### 11.7 Optional concept / exploration record
 
@@ -838,12 +881,12 @@ Add a header with title, authors, version, DOI, repository, status and AI-use st
 
 ### Changes
 
-Current and previous issue only. The full version history is in `math_research_strategy_evaluation_v1_8_1.md`.
+Current and previous issue only. The full version history is in `math_research_strategy_evaluation_v1_9.md`.
 
 | Version | Main changes |
 | --- | --- |
+| v1.9 (2026-12-11) | Autonomous runs (§9.4): session-start review and file reorganization, closing points, a roadmap update and review at each one, stop conditions S1–S8 (including a session handoff when a session grows too long), a run report, and the 8,000-character limit on the operating prompt. Checklist step 7 and §9.2 point to it. Evaluation file: failure mode F15 and a rule-register entry. |
 | v1.8.1 (2026-12-09) | Machine-readable records added to §8.6: claims file required at the public-repository rung, formal statements contributed to shared registries where feasible, negative results, status on every claim. Template §11.11. |
-| v1.8 (2026-12-09) | Working premise that expert review attention is saturated by AI-assisted claims, with consequences and a revisit condition (Scope). Checklist step 9. Value screen and novelty report (§4.1–§4.2). Review-evidence and dissemination entries expanded (§8.1); review packet extended (§8.4). New §8.5 self-produced verification ladder (statement audit, adversarial audit with stop rule, computational checks, risk-first formalization with verification table, author vouching gate) and §8.6 dissemination ladder with review triggers, status discipline and corrections. Adversarial-auditor contract (§9.2). Templates §11.8–§11.10. Existing section numbers unchanged. |
 
 As of v1.7 the strategy is split into this core file (§0–§9, working templates, sources) and the evaluation file (pilot, rule register, pilot templates, history, Appendix A). Section numbers are unchanged; moved sections remain as stubs here.
 
@@ -859,4 +902,4 @@ Checked during v1.2, not re-browsed since. They support only the narrow points a
 
 ## Appendix A. Retrospective review protocol
 
-Moved to `math_research_strategy_evaluation_v1_8_1.md` (same section numbers, A.1–A.9). It is an optional protocol for retrospective review of the policy, not part of ordinary research.
+Moved to `math_research_strategy_evaluation_v1_9.md` (same section numbers, A.1–A.9). It is an optional protocol for retrospective review of the policy, not part of ordinary research.
