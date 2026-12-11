@@ -1,6 +1,6 @@
 # A general strategy for mathematical research
 
-*Version 1.8, 2026-12-09. Covers problem solving, theory building, and exploratory research. A research operating policy, not a validated predictor of mathematical breakthroughs. Changes are listed in §12. Pilot, rule register, pilot templates, version history and Appendix A are in `math_research_strategy_evaluation_v1_8.md`.*
+*Version 1.8.1, 2026-12-09. Covers problem solving, theory building, and exploratory research. A research operating policy, not a validated predictor of mathematical breakthroughs. Changes are listed in §12. Pilot, rule register, pilot templates, version history and Appendix A are in `math_research_strategy_evaluation_v1_8_1.md`.*
 
 **Purpose:** spend limited research effort on consequential, checkable mathematical progress: solving problems, developing useful concepts and theories, and discovering which questions and structures deserve further work. Preserve room for difficult, unconventional ideas and for exploration whose conclusions cannot be predicted in advance.
 
@@ -550,7 +550,7 @@ Checked results need not wait for reviewers who may never come, and unreviewed c
 | Rung | Requirement | Purpose |
 | --- | --- | --- |
 | Private | — | Work in progress |
-| Public repository | Status banner (§11.10), AI-use statement, verification table, novelty report, known weak points, open issue tracker | Availability, timestamp, invitation to unsolicited checking |
+| Public repository | Status banner (§11.10), AI-use statement, verification table, novelty report, known weak points, open issue tracker, machine-readable claims file (§11.11) | Availability, timestamp, invitation to unsolicited checking |
 | Archived release with DOI | Tagged release deposited in a long-term archive (for example Zenodo) | Permanent, citable version |
 | Preprint server | Endorsement where required; status and AI-use lines on the first page; the server's current policy on AI-assisted work checked | Discoverability in the field |
 | Formal review request | A trigger below holds | Specialist verification; entry into the refereed literature |
@@ -564,6 +564,13 @@ Checked results need not wait for reviewers who may never come, and unreviewed c
 (~) Prefer channels where reviewing is someone's role, such as journal submission, where finding referees is the editor's job, over unsolicited personal requests. Contact an individual expert only when that person posed the problem or the result bears directly on their work: once, with the §8.4 packet, accepting a decline without follow-up pressure. Do not send unsolicited requests in volume.
 
 **Status discipline.** Outside the repository, never describe a claim as proved, solved or verified without stating its review evidence (§8.1). A result that claims to settle a named open problem carries "unrefereed" on its first page until specialist review exists.
+
+**Machine-readable records (v1.8.1).** (~) A growing share of mathematics is produced and read by AI systems, so publish results in a form an agent can use without parsing a PDF:
+
+- **Claims file.** One record per definition, hypothesis, theorem, lemma and observation: exact statement, dependencies, status (§8.1), verification by kind, open items, novelty verdict and links (§11.11). Keep it in step with the manuscript; the manuscript governs if they disagree.
+- **Formal statement.** Where feasible, state the main result or the problem it addresses in a proof assistant, and contribute the statement of an open problem to a shared registry of formal conjectures under its honest category (open until a proof is accepted). A formal statement is far cheaper than a formal proof, and it turns the problem into a target that independent provers can attack, which is verification that does not depend on reviewers' time. Check statement fidelity against the source (§8.1) and record the fidelity questions.
+- **Negative results.** Record counterexamples, refuted conjectures, gaps found in published arguments and dead ends, with their scope (§10.1). They are cheap to publish and spare later work.
+- **Status on every claim.** A claim published without its status can be cited or learned as settled fact. Status travels with each record, not only in the banner.
 
 **Corrections.** Correct published errors in the repository and in a new archived version, and record the error; never silently replace a version.
 
@@ -662,11 +669,11 @@ Separate "not achieved by the checkpoint" from "mathematically impossible", and 
 
 ### 10.3 Bounded prospective pilot
 
-Moved to `math_research_strategy_evaluation_v1_8.md` (same section number). Optional policy evaluation, needed only when evaluating the strategy itself (§9.3). Lightweight and accountable research do not require it.
+Moved to `math_research_strategy_evaluation_v1_8_1.md` (same section number). Optional policy evaluation, needed only when evaluating the strategy itself (§9.3). Lightweight and accountable research do not require it.
 
 ### 10.4 Rule register
 
-Moved to `math_research_strategy_evaluation_v1_8.md` (same section number). The basis of each rule and what would count against it in a pilot.
+Moved to `math_research_strategy_evaluation_v1_8_1.md` (same section number). The basis of each rule and what would count against it in a pilot.
 
 ## 11. Templates
 
@@ -745,11 +752,11 @@ Moved to `math_research_strategy_evaluation_v1_8.md` (same section number). The 
 
 ### 11.5 Pilot pre-registration block
 
-Moved to `math_research_strategy_evaluation_v1_8.md` (same section number). Template for the pilot (§10.3).
+Moved to `math_research_strategy_evaluation_v1_8_1.md` (same section number). Template for the pilot (§10.3).
 
 ### 11.6 Pilot end assessment
 
-Moved to `math_research_strategy_evaluation_v1_8.md` (same section number). Template for the pilot (§10.3).
+Moved to `math_research_strategy_evaluation_v1_8_1.md` (same section number). Template for the pilot (§10.3).
 
 ### 11.7 Optional concept / exploration record
 
@@ -800,16 +807,43 @@ Use only when the probe or path card does not already hold this information.
 **Known weak points:** <list>; report problems at <issue tracker>.
 ```
 
+### 11.11 Claims file (machine-readable)
+
+YAML or JSON at the repository root. Minimal record, one per claim:
+
+```yaml
+- id: thm-1.1                     # stable identifier, reused across versions
+  type: theorem                   # definition / hypothesis / conjecture / theorem / lemma / corollary / observation
+  title: <short name>
+  location: {section: "1.1", proof_section: "4"}
+  statement: >-
+    <exact statement, notation as in the manuscript>
+  hypotheses: [<ids>]
+  depends_on: [<ids>, including cited external results]
+  status: claimed-proof           # or claimed-proof-with-open-items / conjecture / cited / observation / convention
+  verification:                   # by kind; list what each kind covers
+    read: [<steps checked only by reading>]
+    symbolic: [<identities>]
+    lean: [<theorem names>]
+    numerical: <scope>
+    adversarial_audit: [<round ids>]
+    specialist_review: none
+  open_items: [<named gaps or missing references>]
+  novelty: <§4.1 verdict, search date, report link>
+```
+
+Add a header with title, authors, version, DOI, repository, status and AI-use statement, and a vocabulary block defining every status and verification kind used.
+
 ## 12. Revision notes and sources
 
 ### Changes
 
-Current and previous issue only. The full version history is in `math_research_strategy_evaluation_v1_8.md`.
+Current and previous issue only. The full version history is in `math_research_strategy_evaluation_v1_8_1.md`.
 
 | Version | Main changes |
 | --- | --- |
+| v1.8.1 (2026-12-09) | Machine-readable records added to §8.6: claims file required at the public-repository rung, formal statements contributed to shared registries where feasible, negative results, status on every claim. Template §11.11. |
 | v1.8 (2026-12-09) | Working premise that expert review attention is saturated by AI-assisted claims, with consequences and a revisit condition (Scope). Checklist step 9. Value screen and novelty report (§4.1–§4.2). Review-evidence and dissemination entries expanded (§8.1); review packet extended (§8.4). New §8.5 self-produced verification ladder (statement audit, adversarial audit with stop rule, computational checks, risk-first formalization with verification table, author vouching gate) and §8.6 dissemination ladder with review triggers, status discipline and corrections. Adversarial-auditor contract (§9.2). Templates §11.8–§11.10. Existing section numbers unchanged. |
-| v1.7 (2026-11-10) | Split into a core file (§0–§9, working templates, sources) and an evaluation file (pilot, rule register, pilot templates, version history, Appendix A); section numbers unchanged, stubs left in the core. Rule clarifications: probe card has six setup fields plus completion fields; revise keeps the miss count on the same path, and only a material change of method family or target starts a new path (§7.3, B1); rerun never combines with simplify or amend, which take precedence; pilot freeze allows logged deviations, and inconclusive items block "retain unchanged"; F10 marker added to pre-registration; rule register scope stated; unavailable backtest files flagged in A.6; probe-review cap default stated; A.7 cases relabelled and one computation-heavy case added; "A1–A7" replaced by a pointer to the v1.1 row; glossary added to §0. |
 
 As of v1.7 the strategy is split into this core file (§0–§9, working templates, sources) and the evaluation file (pilot, rule register, pilot templates, history, Appendix A). Section numbers are unchanged; moved sections remain as stubs here.
 
@@ -825,4 +859,4 @@ Checked during v1.2, not re-browsed since. They support only the narrow points a
 
 ## Appendix A. Retrospective review protocol
 
-Moved to `math_research_strategy_evaluation_v1_8.md` (same section numbers, A.1–A.9). It is an optional protocol for retrospective review of the policy, not part of ordinary research.
+Moved to `math_research_strategy_evaluation_v1_8_1.md` (same section numbers, A.1–A.9). It is an optional protocol for retrospective review of the policy, not part of ordinary research.
