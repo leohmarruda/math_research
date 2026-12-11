@@ -551,7 +551,7 @@ Checked results need not wait for reviewers who may never come, and unreviewed c
 | Rung | Requirement | Purpose |
 | --- | --- | --- |
 | Private | — | Work in progress |
-| Public repository | Status banner (§11.10), AI-use statement, verification table, novelty report, known weak points, open issue tracker, machine-readable claims file (§11.11) | Availability, timestamp, invitation to unsolicited checking |
+| Public repository | Status banner (§11.10), AI-use statement, verification table, novelty report, known weak points, open issue tracker, machine-readable claims file (§11.11); layout in the file-organization convention, §10 | Availability, timestamp, invitation to unsolicited checking |
 | Archived release with DOI | Tagged release deposited in a long-term archive (for example Zenodo) | Permanent, citable version |
 | Preprint server | Endorsement where required; status and AI-use lines on the first page; the server's current policy on AI-assisted work checked | Discoverability in the field |
 | Formal review request | A trigger below holds | Specialist verification; entry into the refereed literature |

@@ -1,6 +1,6 @@
 # Organizing a mathematical research project (v1.2)
 
-*v1.2, 2026-12-11: §8 gives homes to the verification and dissemination records of strategy v1.8–v1.9 (audit logs, novelty reports, verification tables, status banner, claims file) and to session and model handoffs; §9 adds the session-start routine and what to attach to a new session. Section numbers unchanged. v1.1, 2026-11-10: added §8; the maintenance routine became §9.*
+*v1.2, 2026-12-11: §8 gives homes to the verification and dissemination records of strategy v1.8–v1.9 (audit logs, novelty reports, verification tables, status banner, claims file) and to session and model handoffs; §9 adds the session-start routine and what to attach to a new session; new §10 on publication repositories. Earlier section numbers unchanged. v1.1, 2026-11-10: added §8; the maintenance routine became §9.*
 
 This is a reusable convention for projects that combine mathematical writing, exploratory notes, computation, external sources, and review. Adapt the directory names to the size of the project. The governing rule is that a new collaborator should be able to find the current claim, its proof, its evidence, its open gaps, and earlier versions without guessing which file is authoritative.
 
@@ -20,6 +20,7 @@ project/
   data/                     # Inputs, certificates, and reproducible results
   references/               # Papers and other external source material
   deliverables/             # PDFs and immutable packets sent to others
+  public_repos/             # Separate Git repositories for public release (§10)
   archive/                  # Superseded drafts and historical records
   tmp/                      # Disposable local build and transfer work
 ```
@@ -106,10 +107,35 @@ If the project follows a research strategy that uses probe cards, path cards, re
 | Claims file | `claims.yaml` at the repository root, kept in step with the manuscript, which governs if they disagree |
 | Session handoff | `HANDOFF.md` at the root, replaced at each handoff; earlier ones live in Git history or `archive/logs/` |
 
+Once a record is published, its maintained copy moves to the publication repository (§10).
+
 Claim status words in `STATUS.md` should match the strategy's: conjecture, argument with named gaps, complete claimed proof, refuted, plus "conditional" and "observed" where they apply.
 
 ## 9. A light maintenance routine
 
 **At the start of a session**, attach the governing files (strategy, prompt, this convention), `README.md`, `STATUS.md`, `ROADMAP.md`, `HANDOFF.md`, and whatever the handoff names. Check that the status and roadmap agree, re-rank the roadmap, and do the periodic checks below if they are due. Then work.
 
-**During and at the end of a session**, update the current status and roadmap only if the conclusion or priority changed. When a session grows too long, write `HANDOFF.md` before starting the next one. Promote useful notes and results from temporary work. At a review milestone, freeze a packet. Periodically check for stale links, duplicate delivery folders, superseded drafts still marked current, and inventory drift. Stop organizing when a reader can reliably answer what is current and reproduce the important claims.
+**During and at the end of a session**, update the current status and roadmap only if the conclusion or priority changed. When a session grows too long, write `HANDOFF.md` before starting the next one. Promote useful notes and results from temporary work. At a review milestone, freeze a packet. Periodically check for stale links, duplicate delivery folders, superseded drafts still marked current, inventory drift, and whether each publication repository's README, claims file, version and DOI still match `STATUS.md`. Stop organizing when a reader can reliably answer what is current and reproduce the important claims.
+
+## 10. Publication repositories
+
+When work reaches the public-repository rung of the strategy's dissemination ladder, publish it from a separate Git repository under `public_repos/<repo-name>/`, one per paper or release unit. It is a curated copy of what a reader needs, not a mirror of the working project.
+
+```text
+public_repos/<repo-name>/
+  README.md                      # Status banner, the result in a paragraph, reading path, DOI badge
+  paper/                         # Manuscript source and PDF
+  paper/notes/                   # VERIFICATION.md, AUDIT_LOG.md, NOVELTY_CHECK_<date>.md
+  claims.yaml                    # Machine-readable claims
+  checks/                        # Symbolic and small computational checks
+  numerical/                     # Numerical campaigns: scripts, README, results
+  formal/                        # Proof-assistant code with build log, axiom audit and checksums
+  LICENSE, LICENSE-CC-BY-4.0.md  # Licence for code and licence for text
+  CITATION.cff, .zenodo.json     # Citation and archive metadata
+```
+
+- **One editable copy.** Once a record is published (status banner, verification table, audit log, novelty report, claims file), maintain it in the publication repository and link to it from `STATUS.md`. The §8 homes then hold only working material not yet published. Scripts, data and formal code are copied in; do not edit them on both sides. Note the source path of each copied component in its README so later changes in the working project can be carried over.
+- **Releases are frozen.** Each archived release (a tagged release with its DOI) is a snapshot, like a review packet (§5). Correct an error with a new release and an errata entry, never by altering an old one. Record the current version and DOI in the repository README and in the project's `STATUS.md`.
+- **Public means public.** Before the first push and before each release, check for private notes, credentials, local paths, and material whose licence forbids redistribution. Cite external sources from `references/`; do not copy them in.
+- **Nesting.** If the working project is itself a Git repository, exclude `public_repos/` in its `.gitignore` (or use a submodule) so the two histories stay separate.
+- **Not a deliverable.** `deliverables/` keeps frozen packets sent to particular readers; `public_repos/` holds the live public version.
