@@ -1,8 +1,8 @@
 # A strategy for scientific psychology research
 
-Version 1.1 · 16 December 2026
+Version 1.2 · 16 December 2026
 
-*Version 1.1: consistency corrections and updated cross-references.*
+*Version 1.2: verdict wording (§5.3), the author's ratings of AI outputs (§9), and how this review sequence relates to the manuscript review and to model families (§10).*
 
 This guide is for an independent researcher or small team, possibly using AI. It covers conceptual and theoretical psychology, evidence synthesis, modeling, measurement, and empirical research. The default is to exploit existing evidence and develop discriminating explanations before commissioning new data collection, when that route can answer the question. It is not a clinical practice manual, a statistical cookbook, or a substitute for ethics review or domain expertise.
 
@@ -156,7 +156,7 @@ For synthesis, compare design, constructs, population and context before pooling
 
 Orient with reliable reviews and alternative terminology; compare the nearest primary theories, methods or studies; refresh before dissemination. Search mechanisms as well as labels, empirical predictions, operationalizations and prior tests. Distinguish novelty in construct, explanation, prediction, evidence, method, application and synthesis. Compare exact contributions, not just titles. Novelty is not importance: state who or what research decision could benefit.
 
-Use one verdict per claimed dimension: **unsearched**; **overlap unresolved**; **subsumed on the stated dimension**; **no antecedent identified within the documented search**. The last includes checked partial overlap when the nearest work and exact difference are named. A finite search cannot certify priority. Inaccessible likely antecedents leave overlap unresolved. Record scope and date, sources inspected and missing comparisons; retain educational or practical value separately if originality disappears.
+Use one verdict per claimed dimension: **unsearched**; **overlap unresolved**; **subsumed on the stated dimension**; **no antecedent identified within the documented search**. The last includes checked partial overlap when the nearest work and exact difference are named. A phrase such as "partial overlap" is not a verdict: with the nearest work and the exact difference named and checked it is the last verdict above; otherwise it is overlap unresolved. A finite search cannot certify priority. Inaccessible likely antecedents leave overlap unresolved. Record scope and date, sources inspected and missing comparisons; retain educational or practical value separately if originality disappears.
 
 ## 6. Empirical design, analysis and validation
 
@@ -249,7 +249,7 @@ Do not autonomously recruit people, run a deception/manipulation/intervention, c
 
 Minimize data; store identifiers separately under restricted access, use encryption and controlled permissions, record retention/deletion and sharing rules. Pseudonymized data can remain identifiable. Do not upload identifiable, restricted or sensitive participant data to an AI service or include it in a review packet without explicit authorization and appropriate controls. Check reidentification risk including small cells, free text and linkage. Share only what is permitted; use safe synthetic examples or controlled access where appropriate. Open science does not override consent, confidentiality or licenses.
 
-AI may help generate theories, locate and compare sources, draft protocols, code analyses, simulate, and critique. Verify sources, code and outputs; record model/tool versions and meaningful exposure. AI-generated participants, interviews, psychometric responses or case narratives are not empirical human observations. Label simulations and fictional examples; human-derived evidence must have traceable authorized provenance. Never invent ethics approvals, participant data, analyses, or peer reviews. Preserve human author accountability and follow venue-specific AI policies.
+AI may help generate theories, locate and compare sources, draft protocols, code analyses, simulate, and critique. Verify sources, code and outputs; record model/tool versions and meaningful exposure. AI-generated participants, interviews, psychometric responses or case narratives are not empirical human observations. Label simulations and fictional examples; human-derived evidence must have traceable authorized provenance. The author's own ratings or annotations of AI outputs are researcher judgments, not participant data, if labelled as such and not offered as evidence about people. Ratings by other people, or by the author as a studied participant, are human data under this section. Never invent ethics approvals, participant data, analyses, or peer reviews. Preserve human author accountability and follow venue-specific AI policies.
 
 ## 10. Claim status, verification and dissemination
 
@@ -268,7 +268,9 @@ No single verification ladder proves empirical truth. Audit the dimensions that 
 
 **Review sequence:** (1) scope and inference audit: abstract/conclusion match actual design and evidence; (2) source/phenomenon audit: inspect critical sources and counterevidence; (3) theory/measurement audit: strongest rival, construct interpretation and discriminating tests; (4) method/analysis audit where applicable: exact protocol, estimand, identification, code, output and deviations; reproduce feasible computations, check independent calculations or sensitivity, document failed runs; (5) ethics, privacy, novelty and author gate. Use formal verification only for stable, consequential mathematical model results when it improves on cheaper checks; it cannot verify their empirical premises. Report what was not checked and why.
 
-Choose reviews by uncertainty: theory specialist, psychometrician, statistician/causal methodologist, qualitative expert, clinical or ethics expert as appropriate. Ask for one specific review question and supply the exact evidence without persuasive framing. A fresh model family may reveal blind spots; record which material and previous verdicts it saw. Independent human review means a human actually performed the named check. Preserve scope of audits and mark stale after material changes. Classify objections as answered, accepted with revision, open or outside scope; acknowledge substantive unresolved objections in the work.
+Choose reviews by uncertainty: theory specialist, psychometrician, statistician/causal methodologist, qualitative expert, clinical or ethics expert as appropriate. Ask for one specific review question and supply the exact evidence without persuasive framing. A fresh model family may reveal blind spots; record which material and previous verdicts it saw. Count families relative to the drafter (compute policy §2): a Claude review of Claude-drafted work is same-family. Independent human review means a human actually performed the named check. Preserve scope of audits and mark stale after material changes. Classify objections as answered, accepted with revision, open or outside scope; acknowledge substantive unresolved objections in the work.
+
+**Relation to the manuscript review.** For a manuscript meant to leave private status, the root `CLAUDE.md` order applies: do steps (1)–(4) above, then review with `ARTICLE_REVIEW/review_prompt_v2_3.txt`, repair until stable, then edit. That review is not one of these audits and replaces none. "Stable" (root `CLAUDE.md`) is the readiness test for the text; a project's own count of clean rounds must say which audit it counts and may not stand in for it. A repair that changes a claim, result or method reopens the affected audits.
 
 For external release, prepare a scoped novelty comparison and exact-version audit, verify permissions and venue policies, distinguish proposed, observed and confirmed claims, and obtain author authorization. Request specialist review when the question matters, the packet is ready and the reviewer is suited to it. A preprint is not peer review. Correct errors transparently in new versions; preserve old circulated artifacts subject to privacy/withdrawal obligations.
 
@@ -360,6 +362,6 @@ The references below were located and relevant descriptions or sections checked 
 
 ## Companion documents
 
-- [Operating prompt](psychology_research_prompt_v1_1.md)
+- [Operating prompt](psychology_research_prompt_v1_2.md)
 - [Project file organization](psychology_project_file_organization_v1_1.md)
-- [Strategy evaluation](psychology_research_strategy_evaluation_v1_1.md)
+- [Strategy evaluation](psychology_research_strategy_evaluation_v1_2.md)

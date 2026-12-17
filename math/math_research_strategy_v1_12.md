@@ -1,8 +1,8 @@
 # A general strategy for mathematical research
 
-*Version 1.11, 2026-12-16. Covers problem solving, theory building, and exploratory research. A research operating policy, not a validated predictor of mathematical breakthroughs. Changes are listed in §12. Pilot, rule register, pilot templates, version history and Appendix A are in `math_research_strategy_evaluation_v1_11.md`.*
+*Version 1.12, 2026-12-16. Covers problem solving, theory building, and exploratory research. A research operating policy, not a validated predictor of mathematical breakthroughs. Changes are listed in §12. Pilot, rule register, pilot templates, version history and Appendix A are in `math_research_strategy_evaluation_v1_12.md`.*
 
-*Version 1.11: consistency corrections and updated cross-references.*
+*Version 1.12: model family defined relative to the drafter, "substantive change" defined, relation to the manuscript review stated (§8.5, §8.6), outreach drafts and older Lean pilots handled.*
 
 **Purpose:** spend limited research effort on consequential, checkable mathematical progress: solving problems, developing useful concepts and theories, and discovering which questions and structures deserve further work. Preserve room for difficult, unconventional ideas and for exploration whose conclusions cannot be predicted in advance.
 
@@ -541,7 +541,9 @@ Prepare one precise statement, its proof, a dependency list, a comparison with p
 Use steps 1–3 as appropriate during development. Before dissemination, complete the statement and adversarial audits, report applicable computational checks, prepare the verification table and reach the author decision. **Step 4 is optional.** Its timing rule also applies to autonomous runs and review handoffs.
 
 1. **Statement audit.** Compare the theorem as stated with the title, the abstract and any claim to settle a named problem: quantifiers, genericity conditions, hidden or conditional hypotheses, and whether the proof establishes the stated theorem or a weaker one. (~) This is a frequent failure of AI-assisted manuscripts and the cheapest to check.
-2. **Adversarial audit.** Give a reviewer agent the full proof and its dependencies, without persuasive framing, and ask it to find a counterexample, a gap or an unjustified step (§9.2). Audit each critical step separately and the whole manuscript once. Log every objection and its resolution (fixed, rebutted with an argument, or open) in an audit log (§11.8). Fix the stop rule before the first round; default: two consecutive clean rounds after the last substantive change, by reviewers from at least two model families. (~) Same-family reviewers share blind spots; different families reduce the correlation without removing it. Record the result as "adversarial audit", never as independent verification.
+2. **Adversarial audit.** Give a reviewer agent the full proof and its dependencies, without persuasive framing, and ask it to find a counterexample, a gap or an unjustified step (§9.2). Audit each critical step separately and the whole manuscript once. Log every objection and its resolution (fixed, rebutted with an argument, or open) in an audit log (§11.8). Fix the stop rule before the first round; default: two consecutive clean rounds after the last substantive change, by reviewers from at least two model families. A **substantive change** alters a statement, hypothesis, definition, proof step or dependency, or the scope of a claim; rewording, notation, typography and added explanation that alters no step are not substantive, but list them in the log. Count families relative to the drafter (compute policy §2): a reviewer from the family that drafted or last substantively edited the text is same-family, so a Claude review of Claude-drafted work is same-family. Relabel earlier rounds by this rule; a round that was same-family does not count toward the two-family requirement. (~) Same-family reviewers share blind spots; different families reduce the correlation without removing it. Record the result as "adversarial audit", never as independent verification.
+
+**Relation to the manuscript review.** The root `CLAUDE.md` order applies to every manuscript before it leaves private status, the public-repository rung included: review with `ARTICLE_REVIEW/review_prompt_v2_3.txt`, repair until stable, then edit. Do steps 1–3 first, then the review. The review is not an adversarial-audit round and does not replace one. A repair that changes a claim, proof or method is a substantive change: it reopens the audit for the affected parts and, by the root rule, the review for those parts.
 3. **Computational checks.** Symbolic verification of identities and estimates; counterexample searches over random, degenerate and adversarial inputs, with their scope reported (§6, §8.3).
 4. **Decide whether to use Lean.** Apply the two cases below before ranking formalization targets. Skipping Lean is compatible with every dissemination rung. An unresolved mathematical gap still needs repair or an explicit qualification.
 5. **Author vouching gate.** (~) Before a claim leaves private status, the researcher should be able to state its core mechanism in a paragraph and defend the weakest step in the verification table. If not, publish it labeled "AI-generated argument, not vouched for by the author", or hold it.
@@ -555,7 +557,7 @@ Consider a formal proof only in either of these cases.
 - **Final manuscript review.** A complete draft exists, its main statements and proof structure are stable, and the purpose is a last correctness check before release or resubmission. Select the most consequential remaining uncertainty. Routine final edits need no Lean work.
 - **Critical or key result.** Even early in a project, a precisely stated result may determine whether the main argument survives, support several substantial conclusions or decide whether to invest in a research direction. Name what would change if it failed. A routine dependency or difficulty alone does not qualify.
 
-In either case, compare the expected gain with the best cheaper check and the likely cost of rewriting (§5, B4). If Lean wins, use the existing increment record for the reason, exact target and effort cap. Start with the smallest statement that captures the risk. Stop when the question is resolved, the cap is reached or the statement changes materially. Reassess before expanding scope. If the proof is in flux, isolate a stable key lemma or defer.
+In either case, compare the expected gain with the best cheaper check and the likely cost of rewriting (§5, B4). If Lean wins, use the existing increment record for the reason, exact target and effort cap. Start with the smallest statement that captures the risk. Stop when the question is resolved, the cap is reached or the statement changes materially. Reassess before expanding scope. If the proof is in flux, isolate a stable key lemma or defer. Lean work begun before this rule: at the next session start, justify it under one of the two cases in the increment record or stop it and record the stop. Declarations already checked keep their value for the scope checked.
 
 (~) Early formalization can expose a hidden hypothesis before downstream work accumulates. For example, a compactness lemma used by three main theorems may merit an early check if a missing hypothesis would invalidate all three. If the topology is still changing, first try a counterexample in each candidate topology. Translating routine algebra does little to resolve the compactness question.
 
@@ -574,7 +576,7 @@ Checked results need not wait for reviewers who may never come, and unreviewed c
 | Rung | Requirement | Purpose |
 | --- | --- | --- |
 | Private | — | Work in progress |
-| Public repository | Status banner (§11.10), AI-use statement, verification table, novelty report, known weak points, open issue tracker, machine-readable claims file (§11.11); layout in the file-organization convention, §10 | Availability, timestamp, invitation to unsolicited checking |
+| Public repository | Stable manuscript review (§8.5, relation to the manuscript review); status banner (§11.10), AI-use statement, verification table, novelty report, known weak points, open issue tracker, machine-readable claims file (§11.11); layout in the file-organization convention, §10 | Availability, timestamp, invitation to unsolicited checking |
 | Archived release with DOI | Tagged release deposited in a long-term archive (for example Zenodo) | Permanent, citable version |
 | Preprint server | Endorsement where required; status and AI-use lines on the first page; the server's current policy on AI-assisted work checked | Discoverability in the field |
 | Formal review request | A trigger below holds | Specialist verification; entry into the refereed literature |
@@ -585,7 +587,7 @@ Checked results need not wait for reviewers who may never come, and unreviewed c
 - someone else's work would build on it, or a recorded dependency in another program needs it;
 - it meets a criterion of significance written down in advance and checked against the novelty report, not only the researcher's impression.
 
-(~) Prefer channels where reviewing is someone's role, such as journal submission, where finding referees is the editor's job, over unsolicited personal requests. Contact an individual expert only when that person posed the problem or the result bears directly on their work: once, with the §8.4 packet, accepting a decline without follow-up pressure. Do not send unsolicited requests in volume.
+(~) Prefer channels where reviewing is someone's role, such as journal submission, where finding referees is the editor's job, over unsolicited personal requests. Contact an individual expert only when that person posed the problem or the result bears directly on their work: once, with the §8.4 packet, accepting a decline without follow-up pressure. Do not send unsolicited requests in volume. An outreach draft written before the ladder is complete through the archived release, or before a trigger holds, is held, not sent: mark it "draft, not sent" with the condition it awaits, and record the date if it was sent anyway.
 
 **Status discipline.** Outside the repository, never describe a claim as proved, solved or verified without stating its review evidence (§8.1). A result that claims to settle a named open problem carries "unrefereed" on its first page until specialist review exists.
 
@@ -735,11 +737,11 @@ Separate "not achieved by the checkpoint" from "mathematically impossible", and 
 
 ### 10.3 Bounded prospective pilot
 
-Moved to `math_research_strategy_evaluation_v1_11.md` (same section number). Optional policy evaluation, needed only when evaluating the strategy itself (§9.3). Lightweight and accountable research do not require it.
+Moved to `math_research_strategy_evaluation_v1_12.md` (same section number). Optional policy evaluation, needed only when evaluating the strategy itself (§9.3). Lightweight and accountable research do not require it.
 
 ### 10.4 Rule register
 
-Moved to `math_research_strategy_evaluation_v1_11.md` (same section number). The basis of each rule and what would count against it in a pilot.
+Moved to `math_research_strategy_evaluation_v1_12.md` (same section number). The basis of each rule and what would count against it in a pilot.
 
 ## 11. Templates
 
@@ -818,11 +820,11 @@ Moved to `math_research_strategy_evaluation_v1_11.md` (same section number). The
 
 ### 11.5 Pilot pre-registration block
 
-Moved to `math_research_strategy_evaluation_v1_11.md` (same section number). Template for the pilot (§10.3).
+Moved to `math_research_strategy_evaluation_v1_12.md` (same section number). Template for the pilot (§10.3).
 
 ### 11.6 Pilot end assessment
 
-Moved to `math_research_strategy_evaluation_v1_11.md` (same section number). Template for the pilot (§10.3).
+Moved to `math_research_strategy_evaluation_v1_12.md` (same section number). Template for the pilot (§10.3).
 
 ### 11.7 Optional concept / exploration record
 
@@ -904,12 +906,12 @@ Add a header with title, authors, version, DOI, repository, status and AI-use st
 
 ### Changes
 
-Current and previous issue only. The full version history is in `math_research_strategy_evaluation_v1_11.md`.
+Current and previous issue only. The full version history is in `math_research_strategy_evaluation_v1_12.md`.
 
 | Version | Main changes |
 | --- | --- |
-| v1.10 (2026-12-13) | Limited Lean to final manuscript review or key results (§8.5). Clarified evidence and autonomous decisions. Added pilot marker F16. Use prompt v1.7, file convention v1.3 and evaluation v1.10. |
-| v1.9 (2026-12-11) | Autonomous runs (§9.4): session-start review and file reorganization, closing points, a roadmap update and review at each one, stop conditions S1–S8 (including a session handoff when a session grows too long), a run report, and the 8,000-character limit on the operating prompt. Checklist step 7 and §9.2 point to it. Evaluation file: failure mode F15 and a rule-register entry. |
+| v1.12 (2026-12-16) | §8.5: "substantive change" defined; model family counted relative to the drafter; relation to the manuscript review stated; transition for older Lean pilots. §8.6: public repository needs the stable review first; outreach drafts held until a trigger. Use prompt v1.9, file convention v1.4, evaluation v1.12 and compute policy v1.2. |
+| v1.11 (2026-12-16) | Consistency corrections and updated cross-references. |
 
 As of v1.7 the strategy is split into this core file (§0–§9, working templates, sources) and the evaluation file (pilot, rule register, pilot templates, history, Appendix A). Section numbers are unchanged; moved sections remain as stubs here.
 
@@ -925,4 +927,4 @@ Checked during v1.2, not re-browsed since. They support only the narrow points a
 
 ## Appendix A. Retrospective review protocol
 
-Moved to `math_research_strategy_evaluation_v1_11.md` (same section numbers, A.1–A.9). It is an optional protocol for retrospective review of the policy, not part of ordinary research.
+Moved to `math_research_strategy_evaluation_v1_12.md` (same section numbers, A.1–A.9). It is an optional protocol for retrospective review of the policy, not part of ordinary research.

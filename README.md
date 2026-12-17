@@ -58,5 +58,11 @@ Each has its own README. Projects depend on these paths, so search for a name ac
 2. Update every reference to the old name: the documents of that area, the root `CLAUDE.md` table and the project `CLAUDE.md` / `AGENTS.md` files.
 3. Keep research prompts under 8,000 characters.
 4. In `systematic_review/`, run `python -B -m unittest test_audit_calculator` after changing the calculator.
+5. Run `python GUIDELINES/check_guidelines.py`. It lists guideline file names that no longer exist, prompts over the limit and headers that disagree with their file name. Fix everything it reports before committing.
+
+## Keeping guidelines current
+
+- Log shortfalls in `PENDING.md` as they appear; do not edit guidelines ad hoc.
+- `REVIEW_PROCEDURE.md` is the quarterly review (next due 2027-03-16). It produces a report in `reviews/` and proposes changes; the author approves them.
 
 A new project gets a `CLAUDE.md` pointing to its area here. A new area gets a folder here and a row in the root table.

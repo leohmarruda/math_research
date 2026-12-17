@@ -1,10 +1,10 @@
 # Organizing an analytic philosophy research project
 
-Version 1.3 · 16 December 2026
+Version 1.4 · 16 December 2026
 
-*Version 1.3: consistency corrections and updated cross-references.*
+*Version 1.4: version references updated; see the strategy for the changes.*
 
-This convention supports the [research strategy](philosophy_research_strategy_v1_3.md). A new collaborator should be able to locate the exact thesis, argument, source evidence, strongest unresolved objection, current priority, and any draft already circulated. Use existing project names and omit unused folders.
+This convention supports the [research strategy](philosophy_research_strategy_v1_4.md). A new collaborator should be able to locate the exact thesis, argument, source evidence, strongest unresolved objection, current priority, and any draft already circulated. Use existing project names and omit unused folders.
 
 ## 1. Choose one home for each record
 
@@ -37,7 +37,7 @@ The strategy's records have default homes:
 | Audit or novelty record | `reports/<date>_<question>.md` | A section of the argument note |
 | Source ledger | `references/sources.md` | Same |
 
-`STATUS.md` should state the current question and genre, strongest defended conclusion, its chief dependency, nearest overlap, and audit state. `ROADMAP.md` should give the next bounded action, expected artifact, completion criterion, effort, and what would alter the priority. Log earlier decisions separately once they obscure current state. Use `HANDOFF.md` when there is a transfer or context reset. Include the exact next step and minimal files to resume.
+`STATUS.md` should state the current question and genre, strongest defended conclusion, its chief dependency, nearest overlap, and audit state. `ROADMAP.md` should give the next bounded action, expected artifact, completion criterion, effort, and what would alter the priority. Log earlier decisions separately once they obscure current state: when the roadmap passes about 150 lines, or holds answered decisions, finished items or entries older than about four weeks that no longer drive a decision, move them to the log at the next session start. A project with a numbered `current/` set may use a README status block in place of `ROADMAP.md` if the block gives the same fields and is kept current; otherwise create the roadmap. Use `HANDOFF.md` when there is a transfer or context reset. Include the exact next step and minimal files to resume.
 
 ## 3. Manage manuscripts, arguments, and cases
 

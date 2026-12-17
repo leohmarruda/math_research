@@ -1,8 +1,8 @@
 # Evaluating the mathematical research strategy
 
-*Companion to `math_research_strategy_v1_11.md` (the core strategy). Version 1.11, 2026-12-16. Optional: this file is needed only to evaluate or tune the strategy itself, not to do mathematics. Section numbers match the core file; references such as §7.5, §8.3 or §9.3 point to the core file, and §10.3 to §10.4, §11.5, §11.6, §12 and Appendix A are here.*
+*Companion to `math_research_strategy_v1_12.md` (the core strategy). Version 1.12, 2026-12-16. Optional: this file is needed only to evaluate or tune the strategy itself, not to do mathematics. Section numbers match the core file; references such as §7.5, §8.3 or §9.3 point to the core file, and §10.3 to §10.4, §11.5, §11.6, §12 and Appendix A are here.*
 
-*Version 1.11: consistency corrections and updated cross-references.*
+*Version 1.12: version-history rows added; policy version in the pre-registration block is now a placeholder.*
 
 ## 10. Harvest and assess the policy itself (continued)
 
@@ -93,7 +93,7 @@ The basis of the main rules, and what would count against each in the pilot. Rul
 
 ```markdown
 ## Pilot pre-registration
-- Policy version frozen: v1.10; start date; pilot number in sequence (maximum 3):
+- Policy version frozen: <strategy version>; start date; pilot number in sequence (maximum 3):
 - Operator; pilot reviewer(s); mathematical reviewer(s), if different:
 - F3 judge (domain-competent), or "none — F3 unassessable":
 - Program (long-horizon); research modes and scored target types; probe queue:
@@ -143,6 +143,8 @@ The basis of the main rules, and what would count against each in the pilot. Rul
 
 | Version | Main changes |
 | --- | --- |
+| v1.12 (2026-12-16) | §8.5: "substantive change" defined; model family counted relative to the drafter; relation to the manuscript review stated; transition for older Lean pilots. §8.6: public repository needs the stable review first; outreach drafts held until a trigger. Use prompt v1.9, file convention v1.4 and compute policy v1.2. |
+| v1.11 (2026-12-16) | Consistency corrections and updated cross-references. |
 | v1.10 (2026-12-13) | Limited Lean to final manuscript review or key results (§8.5). Clarified evidence and autonomous decisions. Added pilot marker F16. Use prompt v1.7, file convention v1.3 and evaluation v1.10. |
 | v1.9 (2026-12-11) | Autonomous runs added to the core file (§9.4), with session-start review, stop conditions S1–S8 and session handoffs. Failure mode F15 added to the pilot table, pre-registration block and end decision. Rule register: one entry added. |
 | v1.8.1 (2026-12-09) | Machine-readable records added to §8.6: claims file required at the public-repository rung, formal statements contributed to shared registries where feasible, negative results, status on every claim. Template §11.11. Rule register: one entry added. |

@@ -1,6 +1,6 @@
-# Organizing a mathematical research project (v1.3)
+# Organizing a mathematical research project (v1.4)
 
-*v1.3, 2026-12-13. Aligns optional proof artifacts and review records with strategy v1.10 (§8.5). Earlier section numbers are unchanged.*
+*v1.4, 2026-12-16. Aligns with strategy v1.12; adds a size limit for `ROADMAP.md` and `STATUS.md` (§2) and a rule for projects whose plan lives in other files (§2). Earlier section numbers are unchanged.*
 
 This is a reusable convention for projects that combine mathematical writing, exploratory notes, computation, external sources, and review. Adapt the directory names to the size of the project. The governing rule is that a new collaborator should be able to find the current claim, its proof, its evidence, its open gaps, and earlier versions without guessing which file is authoritative.
 
@@ -39,9 +39,9 @@ The `README.md` should point to one current manuscript or central theorem, the c
 - What has been checked internally, by computation, and by independent reviewers?
 - What is the next unresolved gap?
 
-`ROADMAP.md` should list bounded tasks with an expected output, a reason to do them, and a stop or promotion condition. Keep exploratory ideas in a backlog rather than presenting them as active obligations.
+`ROADMAP.md` should list bounded tasks with an expected output, a reason to do them, and a stop or promotion condition. Keep exploratory ideas in a backlog rather than presenting them as active obligations. Every roadmap states, at the top, the current mode, the one top item, its budget and the date of the last re-ranking. If the plan lives in other files (a project that predates this convention), either create `ROADMAP.md` or name the plan files in the README and keep the same top block in them.
 
-Move dated progress entries to `archive/logs/` or a separate `RESEARCH_LOG.md` when they make the current status hard to read. A dashboard can provide a short overview, but it should link to the status rather than maintain a competing account. Record important changes in conclusions with dates and links to the supporting reports.
+Move dated progress entries to `archive/logs/` or a separate `RESEARCH_LOG.md` when they make the current status hard to read. As a trigger: when `ROADMAP.md` or `STATUS.md` passes about 150 lines, or holds entries older than about four weeks that no longer drive a decision, move them to the log at the next session start. Done items and answered decisions leave the roadmap then. A dashboard can provide a short overview, but it should link to the status rather than maintain a competing account. Record important changes in conclusions with dates and links to the supporting reports.
 
 ## 3. Name and version mathematical writing clearly
 

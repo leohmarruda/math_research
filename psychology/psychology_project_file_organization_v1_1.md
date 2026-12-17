@@ -4,7 +4,7 @@ Version 1.1 · 16 December 2026
 
 *Version 1.1: consistency corrections and updated cross-references.*
 
-This convention supports the [research strategy](psychology_research_strategy_v1_1.md). A collaborator should be able to identify the current research question, theory or claim, empirical support and limitations, methods, access authorization, next step, and the exact version reviewed. Use a small working tree and add records only when they serve a scientific, ethical or reproducibility purpose.
+This convention supports the [research strategy](psychology_research_strategy_v1_2.md). A collaborator should be able to identify the current research question, theory or claim, empirical support and limitations, methods, access authorization, next step, and the exact version reviewed. Use a small working tree and add records only when they serve a scientific, ethical or reproducibility purpose.
 
 ## 1. Give each kind of record one home
 

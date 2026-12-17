@@ -1,10 +1,10 @@
 # Evaluating the analytic philosophy research strategy
 
-Version 1.3 · 16 December 2026
+Version 1.4 · 16 December 2026
 
-*Version 1.3: consistency corrections and updated cross-references.*
+*Version 1.4: version references updated; see the strategy for the changes.*
 
-This optional companion tests the [strategy](philosophy_research_strategy_v1_3.md) as a workflow. (~) The protocol is an unsourced design proposal. It is designed to detect failures and compare burdens. A small pilot cannot establish that the strategy causes better philosophy or that it outperforms a feasible baseline.
+This optional companion tests the [strategy](philosophy_research_strategy_v1_4.md) as a workflow. (~) The protocol is an unsourced design proposal. It is designed to detect failures and compare burdens. A small pilot cannot establish that the strategy causes better philosophy or that it outperforms a feasible baseline.
 
 ## 1. Evaluation questions
 
@@ -102,6 +102,8 @@ Use these constructed tests to check how an operator applies the policy. Record 
 For each exercise, record **captured**, **partly captured**, **missed**, or **indeterminate**, with the specific reason. Review any disagreement over the expected answer before attributing failure to the operator. A defensible alternative analysis can expose a defect in the exercise.
 
 ## 8. Version record
+
+Version 1.4 states what counts as leaving private status, adds a source status for metadata-only sources, relates the review sequence to the manuscript review and to model families, and points computational studies to the algorithmic strategy and compute policy.
 
 Version 1.2 states which B-rules apply under each profile and defines an evidence-stopped checkpoint. It clarifies the novelty verdict for checked partial antecedents, lists decisions reserved to the researcher, and treats recalled citations as unverified. It adds two SEP style rules checked against the guidelines page (13 December 2026), markers F13–F14, two diagnostic exercises, a model-version freeze for AI operators, a SHA-256 command, and a map from templates to files. These changes respond to a model review of version 1.1. No prospective pilot or independent scoring has been completed.
 

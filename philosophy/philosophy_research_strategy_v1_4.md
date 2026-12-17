@@ -1,10 +1,10 @@
 # A strategy for analytic philosophy research
 
-Version 1.3 · 16 December 2026
+Version 1.4 · 16 December 2026
 
-*Version 1.3: consistency corrections and updated cross-references.*
+*Version 1.4: what counts as leaving private status (§7), source status for metadata-only sources (§8), the relation to the manuscript review and to model families (§8), and computational studies inside a philosophy project (§3).*
 
-This guide is for an individual researcher or a small team. It covers argument assessment, theory building, exploration, and interpretation of philosophical texts. Its aim is to make the question, contribution, and grounds for each conclusion inspectable. The default procedure fits in §0. The [evaluation companion](philosophy_research_strategy_evaluation_v1_3.md) is optional.
+This guide is for an individual researcher or a small team. It covers argument assessment, theory building, exploration, and interpretation of philosophical texts. Its aim is to make the question, contribution, and grounds for each conclusion inspectable. The default procedure fits in §0. The [evaluation companion](philosophy_research_strategy_evaluation_v1_4.md) is optional.
 
 **Evidence convention.** (+) marks a logically established or source-supported point within its stated scope. (~) marks a plausible judgment or proposal whose support is incomplete. (-) marks a speculative claim. Workflow defaults in this suite are (~), unsourced design choices. Claim labels in §8 concern what the work supports. They are independent of priority, novelty, and review status.
 
@@ -80,6 +80,8 @@ Reserve room for unstructured reading when the question itself is immature. At t
 | Formal model | Specify the interpretation of primitives and the exact result. Check the result within the model and assess separately the fidelity of the model to the target |
 
 For defeasible reasoning, state what would defeat the inference. For cases, distinguish a stipulated feature, a claimed possibility, and a judgment about a case. A logically inconsistent scenario fails a possibility test. A disputed judgment can still identify the premise on which disagreement turns. Distinguish an argument showing that a conclusion follows from an account of why its premises should be accepted.
+
+A computational or empirical study run inside a philosophy project (for example a model experiment that tests a philosophical hypothesis) follows the algorithmic strategy for its protocol and registration and the compute policy §4–5 for where it runs and what needs approval. The philosophical conclusion then depends on it as an explicit empirical premise (see empirically informed analysis).
 
 For theory building, record the phenomena, baseline, proposed account, substantive payoff, strongest rival, and revision trigger. Use scope, coherence, explanatory gain, and costs appropriate to the project. For exploration, define a search or comparison that can reveal structure even when the result is unknown. Record selected or generated cases as such.
 
@@ -184,7 +186,7 @@ Give the next session the exact argument or question, current files, critical as
 - deciding what the manuscript presents as original, or making a priority claim
 - withdrawing a central claim, or narrowing it in a way that changes the title, abstract, or thesis
 - adopting or leaving the accountable profile
-- any external action: contacting a person, circulating, submitting, or publishing
+- any external action: contacting a person, circulating, submitting, or publishing. Sending a draft or packet to anyone outside the author's own team, even one reader asked privately, leaves private status: it needs the author's authorization, and for a manuscript the stable review of the root `CLAUDE.md` unless the author records an exception for a labelled working draft
 - deleting or overwriting a circulated packet or an archived record
 
 ## 8. Manage claims and review evidence
@@ -200,6 +202,8 @@ Maintain separate dimensions for claims that carry consequences.
 | Novelty | §4 verdict by dimension and search date |
 | Dissemination | Private, circulated draft, public preprint, submitted, published, corrected |
 
+A source whose existence and bibliographic details are confirmed but whose passage has not been reopened has the status *abstract/metadata only*; do not label it "verified".
+
 A claim can be deductively established from a contested premise. Keep both statuses visible. Say which reading, formal semantics, empirical result, or normative premise the conclusion depends on. Use checkable locators for quotations and central attributions. If only secondary evidence is available, attribute the report to that source and record the gap.
 
 A citation, locator, or quotation supplied from memory, by a model or by a person, has the source status *recalled/unverified* until the passage is reopened. It may guide a search. It cannot support a dependency-bearing claim or appear as checked in a manuscript.
@@ -211,6 +215,8 @@ A citation, locator, or quotation supplied from memory, by a model or by a perso
 3. **Adversarial audit.** Supply the exact argument and assumptions without persuasive framing. Ask for the most consequential specific objection, a concrete failure attempt, the strongest relevant defense, and any remaining uncertainty. A second perspective is valuable when it uses substantively different reasoning or expertise. Record model family and exact scope if AI is used.
 4. **Targeted verification.** Reconstruct a decisive inference independently when feasible. Use formal tools for a stable inference whose failure matters when they offer more than a cheaper check. Reproduce any executed computation and record inputs, coverage, and output.
 5. **Author decision.** Check the central mechanism, weakest premise, scoped literature comparison, and what the manuscript presents as original. Obtain authorization before sending, submitting, or publishing. Record audience, exact revision, status, and applicable venue requirements. A formal derivation establishes its stated result under the formal assumptions. A model audit is recorded as model review. Record independent human review only when it occurred.
+
+**Relation to the manuscript review.** For a manuscript meant to leave private status, the root `CLAUDE.md` order applies: do steps 1–4, then review with `ARTICLE_REVIEW/review_prompt_v2_3.txt`, repair until stable, then edit. That review is not the adversarial audit in step 3 and replaces none of these steps. A repair that changes a claim, premise or argument reopens the affected audits and review. Count model families relative to the drafter (compute policy §2): a Claude review of Claude-drafted work is same-family.
 
 Request specialist review for a specific question when the contribution matters to that audience and the packet is ready. An informal private discussion, a public draft, and a submission serve different purposes. Choose the appropriate channel and describe the actual review evidence. For material changes, reassess affected audits and preserve superseded versions when they were circulated.
 
@@ -255,7 +261,7 @@ Read the opening and conclusion together. Can a reader state the question, the s
 
 Keep the smallest reusable artifact for the outcome. A critique needs the target, exact defect, and scope. A subsumed proposal needs the comparison and any distinct contribution. An interpretive result needs locators and competing readings. A new conceptual distinction needs the cases or arguments it changes. An inconclusive probe needs the question, checked terrain, missing evidence, and useful reentry condition. The original effort is not a reason to generate a publication.
 
-For workflow evaluation, use the [evaluation companion](philosophy_research_strategy_evaluation_v1_3.md). A successful project and an effective allocation rule are different claims.
+For workflow evaluation, use the [evaluation companion](philosophy_research_strategy_evaluation_v1_4.md). A successful project and an effective allocation rule are different claims.
 
 ## 11. Minimal templates
 
@@ -295,6 +301,6 @@ Reviewer or tool / date:
 
 ## 12. Companion documents
 
-- [Operating prompt](philosophy_research_prompt_v1_3.md)
-- [Project file organization](philosophy_project_file_organization_v1_3.md)
-- [Evaluation protocol](philosophy_research_strategy_evaluation_v1_3.md)
+- [Operating prompt](philosophy_research_prompt_v1_4.md)
+- [Project file organization](philosophy_project_file_organization_v1_4.md)
+- [Evaluation protocol](philosophy_research_strategy_evaluation_v1_4.md)

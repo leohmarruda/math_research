@@ -1,6 +1,6 @@
 # A general strategy for algorithmic research
 
-*Version 1.1, 2026-12-16. Adapted from Mathematical Research Strategy v1.10 (2026-12-13). Companion documents: `algorithmic_research_prompt_v1_1.md`, `algorithmic_project_file_organization_v1_0.md` and the optional `algorithmic_research_strategy_evaluation_v1_1.md`.*
+*Version 1.1, 2026-12-16. Adapted from Mathematical Research Strategy v1.10 (2026-12-13). Companion documents: `algorithmic_research_prompt_v1_1.md`, `algorithmic_project_file_organization_v1_1.md` and the optional `algorithmic_research_strategy_evaluation_v1_1.md`.*
 
 *Version 1.1: consistency corrections and updated cross-references.*
 

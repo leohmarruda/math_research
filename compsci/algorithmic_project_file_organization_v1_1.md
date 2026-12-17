@@ -1,6 +1,6 @@
 # Organizing an algorithmic research project
 
-*v1.0, 2026-12-16. Adapted from Mathematical Project File Organization v1.3; aligns with Algorithmic Research Strategy v1.0. STRATEGY references refer to that strategy.*
+*v1.1, 2026-12-16. Adapted from Mathematical Project File Organization v1.3; aligns with Algorithmic Research Strategy v1.1 (header corrected from v1.0). STRATEGY references refer to that strategy. Adds a size limit for `ROADMAP.md` and `STATUS.md` (§2).*
 
 The governing rule: a new collaborator should find the exact current task, candidate, guarantees, implementation, evidence, open gaps and historical versions without guessing which copy is authoritative. Use a small layout for small projects; this is a research convention, not a mandatory software architecture.
 
@@ -43,7 +43,7 @@ README points to the authoritative contract, leading candidates, STATUS, ROADMAP
 
 `STATUS.md` answers: which contract(s) are active; which candidate mechanisms and implementation revisions exist; what each guarantees (or does not); what is conjectural, proved with stated review scope, conditional, observed, tested, refuted or stale; what assumptions and evidence support each claim; what comparisons remain unresolved; what is the next decisive uncertainty. Link proof, code, tests and results rather than duplicate them.
 
-`ROADMAP.md` lists approved deep path, bounded probe queue, modes, targets, expected artifacts, criteria, budgets, alternatives and reentry triggers. Record B4 decisions and B1/B2 counts only when applicable. Do not treat backlog as active obligations. Keep dated history in Git, `archive/logs/`, or a compact `RESEARCH_LOG.md` rather than continually append to current status. A dashboard links records, not a competing authoritative summary.
+`ROADMAP.md` lists approved deep path, bounded probe queue, modes, targets, expected artifacts, criteria, budgets, alternatives and reentry triggers. Record B4 decisions and B1/B2 counts only when applicable. Do not treat backlog as active obligations. State at the top the current mode, the one top item, its budget and the date of the last re-ranking. When the roadmap or status passes about 150 lines, or holds finished items, answered decisions or entries older than about four weeks that no longer drive a decision, move them to a log at the next session start. Keep dated history in Git, `archive/logs/`, or a compact `RESEARCH_LOG.md` rather than continually append to current status. A dashboard links records, not a competing authoritative summary.
 
 ## 3. Version task, algorithm and evidence separately
 

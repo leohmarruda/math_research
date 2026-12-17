@@ -1,6 +1,6 @@
 # Models, agents and computation
 
-Version 1.1 · 16 December 2026. Applies to every project. It decides who does the work and where it runs; the area guidelines decide what counts as evidence. Approved project budgets and protocols prevail. Thresholds are starting defaults, not measured optima.
+Version 1.2 · 16 December 2026 (v1.2: model family defined relative to the drafter; handoff batching; OpenAI models as the object of study; queue preconditions; larger owned GPU). Applies to every project. It decides who does the work and where it runs; the area guidelines decide what counts as evidence. Approved project budgets and protocols prevail. Thresholds are starting defaults, not measured optima.
 
 ## 1. Use the cheapest tier that can do the task reliably
 
@@ -26,12 +26,15 @@ Version 1.1 · 16 December 2026. Applies to every project. It decides who does t
 - Start at most 3 in parallel unless the author asks for more. Agents do not spawn agents.
 - Architecture, research judgment and final edits stay with the main agent.
 - Agreement between agents of the same family is not independent verification.
+- **Family is relative to the drafter.** A reviewer is *same-family* if it belongs to the model family that drafted or last substantively edited the work under review, and *cross-family* otherwise. While Claude drafts, a Claude review (Sonnet or Opus) is same-family and an OpenAI review is cross-family. Label rounds recorded earlier by the same rule, relative to whoever drafted that text; a round that was same-family by this rule does not count toward a two-family requirement.
 
 ## 3. OpenAI models: manual activation
 
 - Agents never call the OpenAI API, Codex or ChatGPT on their own.
 - When a second model family is warranted (cross-family audit, stalled path), write a handoff file in the project (question, context, files to attach, expected output), tell the author, park only the dependent path and continue.
 - The author runs it in the subscription interface and returns the answer. Record model and date. Treat the answer as material to check.
+- Because the author is the throughput limit, batch handoffs: keep a list of pending ones in the project, ordered by what blocks a release or a decision, and combine independent questions into one packet. Do not send a handoff for work that is not on the critical path.
+- **Exception, OpenAI models as the object of study** (benchmarks, judge panels): a project whose protocol and budget the author has approved (§5) may run its own pipeline against the named OpenAI models. That is the project's runner, not an agent choosing to call a model. The protocol must name the models and the budget; agents add none and never use such a call as a reviewer.
 - This overrides any routing text in the area prompts that assumes a different default model. Their handoff templates may be used.
 
 ## 4. Where computation runs
@@ -48,6 +51,8 @@ Version 1.1 · 16 December 2026. Applies to every project. It decides who does t
 - Long jobs save checkpoints and can resume. Record command, seed, versions and output path.
 - One GPU process and one Lean job at a time.
 - A queue task states project, action, done criterion, cap, GPU and `Model:` (`sonnet` unless §1 justifies `opus`). The worker cannot ask questions, so decide them beforehand.
+- A queue task also states its **preconditions**: every author decision, confirmation or approval it needs. A task with an unmet precondition is not queued; it goes under "Waiting on the author" until the author has answered.
+- A GPU larger than the local 4 GB that the author already has access to at no charge may be used once the project records host, memory and the author's authorization. Renting hardware is §5.
 - Local small models (`SHARED/local_llm`) are for pipeline tests and validated narrow tasks, not for judgments their README warns against.
 
 ## 5. Cloud and paid resources
