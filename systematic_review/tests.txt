@@ -1,0 +1,13 @@
+test_boundary_and_recovery (test_audit_calculator.Audit.test_boundary_and_recovery) ... ok
+test_budget (test_audit_calculator.Audit.test_budget) ... ok
+test_examples (test_audit_calculator.Audit.test_examples) ... ok
+test_extremes (test_audit_calculator.Audit.test_extremes) ... ok
+test_imperfect (test_audit_calculator.Audit.test_imperfect) ... ok
+test_invalid (test_audit_calculator.Audit.test_invalid) ... ok
+test_inversion_and_small_exhaustive_coverage (test_audit_calculator.Audit.test_inversion_and_small_exhaustive_coverage) ... ok
+test_minimum_planning (test_audit_calculator.Audit.test_minimum_planning) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.307s
+
+OK

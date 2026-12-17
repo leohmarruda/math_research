@@ -1,0 +1,74 @@
+{
+  "scenarios": [
+    {
+      "x": 0,
+      "M_U": 13,
+      "max_loss_pre": 13,
+      "max_residual_loss": 13,
+      "recall_pre_bound": 0.9022556390977443,
+      "recall_post_bound": 0.9022556390977443,
+      "meets_pre": false,
+      "meets_post": false,
+      "alpha": "0.05",
+      "s_assumed": "1",
+      "assumptions": "Simple random sample without replacement; K complete and correct; perfect reference standard, or independent detections with a common s and no false positives; post requires recovering x; unit and stage fixed. Does not cover search losses."
+    },
+    {
+      "x": 0,
+      "M_U": 15,
+      "max_loss_pre": 15,
+      "max_residual_loss": 15,
+      "recall_pre_bound": 0.8888888888888888,
+      "recall_post_bound": 0.8888888888888888,
+      "meets_pre": false,
+      "meets_post": false,
+      "alpha": "0.05",
+      "s_assumed": "0.9",
+      "assumptions": "Simple random sample without replacement; K complete and correct; perfect reference standard, or independent detections with a common s and no false positives; post requires recovering x; unit and stage fixed. Does not cover search losses."
+    },
+    {
+      "x": 0,
+      "M_U": 17,
+      "max_loss_pre": 17,
+      "max_residual_loss": 17,
+      "recall_pre_bound": 0.8759124087591241,
+      "recall_post_bound": 0.8759124087591241,
+      "meets_pre": false,
+      "meets_post": false,
+      "alpha": "0.05",
+      "s_assumed": "0.8",
+      "assumptions": "Simple random sample without replacement; K complete and correct; perfect reference standard, or independent detections with a common s and no false positives; post requires recovering x; unit and stage fixed. Does not cover search losses."
+    },
+    {
+      "x": 1,
+      "M_U": 21,
+      "max_loss_pre": 21,
+      "max_residual_loss": 20,
+      "recall_pre_bound": 0.851063829787234,
+      "recall_post_bound": 0.8581560283687943,
+      "meets_pre": false,
+      "meets_post": false,
+      "alpha": "0.05",
+      "s_assumed": "1",
+      "assumptions": "Simple random sample without replacement; K complete and correct; perfect reference standard, or independent detections with a common s and no false positives; post requires recovering x; unit and stage fixed. Does not cover search losses."
+    }
+  ],
+  "planning": [
+    {
+      "M_U_max": 6,
+      "min_n_if_x_zero_s_1": 1044,
+      "K_scenario": 120,
+      "N": 3000,
+      "alpha": "0.05",
+      "warning": "Scenario with zero findings and a perfect reference standard; does not guarantee approval."
+    },
+    {
+      "M_U_max": 2,
+      "min_n_if_x_zero_s_1": 1895,
+      "K_scenario": 120,
+      "N": 3000,
+      "alpha": "0.05",
+      "warning": "Scenario with zero findings and a perfect reference standard; does not guarantee approval."
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 # A general strategy for algorithmic research
 
-*Version 1.0, 2026-12-16. Adapted from Mathematical Research Strategy v1.10 (2026-12-13). Companion documents: `algorithmic_research_prompt_v1_0.md`, `algorithmic_project_file_organization_v1_0.md` and the optional `algorithmic_research_strategy_evaluation_v1_0.md`.*
+*Version 1.1, 2026-12-16. Adapted from Mathematical Research Strategy v1.10 (2026-12-13). Companion documents: `algorithmic_research_prompt_v1_1.md`, `algorithmic_project_file_organization_v1_0.md` and the optional `algorithmic_research_strategy_evaluation_v1_1.md`.*
+
+*Version 1.1: consistency corrections and updated cross-references.*
 
 **Purpose.** Discover, understand, improve and validate computational mechanisms: algorithms, data structures, reductions, approximation methods, numerical procedures, search strategies and reusable algorithmic principles. Seek consequential, checkable progress rather than a large codebase or a large number of positive results.
 
@@ -158,7 +160,7 @@ Use exactly these verdicts:
 
 State the contribution dimension: mechanism, guarantee, bound, input regime, practical performance, verification, implementation, or educational/expository value. A new implementation of a known method is not a new algorithm by that fact alone. An existing algorithm can still leave a meaningful empirical or theoretical improvement open. A finite search never certifies originality.
 
-Value screen: identify a named computational problem, scientific/application user, dependent project, meaningful resource threshold or general reusable capability. Learning and exploration remain legitimate when no external beneficiary is known; do not manufacture demand. For release prepare the scoped novelty/comparison report (§11.9).
+Value screen: identify a named computational problem, scientific/application user, dependent project, meaningful resource threshold or general reusable capability. Learning and exploration remain legitimate when no external beneficiary is known; do not manufacture demand. If none is identified, publish only with status labels and do not request external review unless another trigger in this section holds. For release prepare the scoped novelty/comparison report (§11.9).
 
 ### 4.2 Invest in proportion to uncertainty
 
@@ -312,6 +314,8 @@ Track significant claims at exact versions, not a single algorithm-wide grade.
 
 Use `[proved here]` only after re-deriving each nontrivial step, checking hypotheses and at least one boundary case; this is self-check, not independent verification. Other labels: `[argument with gaps: ...]`, `[conjecture]`, `[refuted: ...]`, `[cited: source, exact location, argument inspected Y/N]`, `[recalled, unverified]`, `[observation: scope]`, `[executed: revision, scope, result]`, `[not executed]`. Add conditions explicitly. Tests are observations or bounded checks, not proof unless the exhaustive coverage and checker relationship justify the stated proposition. Formal proof of abstract pseudocode is not verification of executable behavior unless the refinement link is established.
 
+Further status words: `tested` (sampled or bounded check at a named revision; an observation, not proof), `stale` (evidence invalidated by a later change) and `proposed` (registry entry for a candidate not yet implemented or checked). `claims.yaml` carries a vocabulary block defining every status it uses.
+
 ### 8.2 Prioritize by dependency and consequence
 
 Map dependencies from contract through lemmas, algorithm, implementation, data, checker and measurement to each claim. Prioritize central assumptions, silent wrong-answer risks and fragile cost claims over isolated safe steps. Name likely failure and cheapest credible check. Avoid long unconditional chains on unverified dependencies; conditional probes are acceptable with scope and budget. If a dependency, contract, code, benchmark protocol or data change affects evidence, mark affected claims stale or withdraw them until rechecked. Preserve historical versions. A repeated reading or another AI family is not automatically independent verification.
@@ -326,13 +330,13 @@ Freeze a small packet containing `START_HERE.md` with one precise audit question
 
 ### 8.5 Risk-first self-verification and formal tools
 
-Before a substantive external research claim, apply the following as appropriate to the claim type, with explicit gaps if checks are unavailable. During development apply the smallest decisive checks first.
+Before a substantive external research claim, complete the statement and adversarial audits; apply the computational and formal checks as appropriate to the claim type, with explicit gaps if a check is unavailable. During development apply the smallest decisive checks first.
 
 1. **Statement/contract audit:** quantifiers, encoding, model, guarantees, edge cases, costs, baseline match and exact claim-to-evidence link.
-2. **Adversarial audit:** identify likely failure point; try concrete counterexamples or conflicting inputs, prove or test the risk. For consequential research claims intended for external sharing, seek two model-family rounds if available, one cross-family. Give exact artifacts and dependencies, log rounds and stop on unresolved substantive gap (repair/revise, or narrow and label claim). If models are unavailable, record missing rounds rather than manufacture them. No gap found within scope is acceptable, not independent verification. Reaudit affected steps after changes; avoid indefinite rounds with no new risk.
+2. **Adversarial audit:** identify likely failure point; try concrete counterexamples or conflicting inputs, prove or test the risk. Fix the stop rule before the first round; default for claims intended for external sharing: two consecutive clean rounds after the last substantive change, by reviewers from at least two model families. Give exact artifacts and dependencies, log rounds and stop on unresolved substantive gap (repair/revise, or narrow and label claim). If models are unavailable, record missing rounds rather than manufacture them. No gap found within scope is acceptable, not independent verification. Reaudit affected steps after changes.
 3. **Computational checks:** for relevant executable or certificate claims, run independently reasoned tests/checks and verify reproducibility to the stated scope. For empirical improvements, audit benchmark protocol and rerun decisive comparisons where feasible. A purely theoretical claim need not have a prototype.
 4. **Selective formal verification:** default to informal proof, targeted tests, exact/interval arithmetic or independent checker in development. Consider Lean or another appropriate formal tool only during final review of a stable manuscript/algorithm release, or for a precisely stated critical result whose failure would alter the main mechanism, guarantee or investment. Examples: stable pruning invariant, sound checker, critical termination lemma or refinement link. Model checking, bounded symbolic tools and proof assistants differ in scope; ordinary testing and use of a solver to explore are not automatically full formal verification. Compare cheaper checks and rewrite cost; formalization is optional even when eligible. Name smallest decisive target, effort cap and decision at stake. Stop on resolution, cap or material specification change and reassess. Never create placeholders or require routine early formalization.
-5. **Author gate:** before external action, present exact claims, evidence, open risks, AI involvement and what the author would be vouching for. Do not imply approval or submission; stop S2. A verified counterexample or unresolved critical contradiction blocks the affected positive claim; a provisional release may report the gap explicitly, with author consent.
+5. **Author gate:** before external action, present exact claims, evidence, open risks, AI involvement and what the author would be vouching for. The author explains the core mechanism and the weakest step, or the work is labelled “not vouched for”. Do not imply approval or submission; stop S2. A verified counterexample or unresolved critical contradiction blocks the affected positive claim; a provisional release may report the gap explicitly, with author consent.
 
 **Verification table:** each main claim/step: contract/version, relevant code/data revision, dependency, kind of evidence and scope, result, remaining uncertainty, evidence path. For formal claims, link exact checked declaration or model, toolchain/dependencies, command/build result, axiom/trusted-base review and comparison to intended specification. Incomplete proof, statement only, bounded model check and full proof are distinct. If no formal verification, one entry “none” suffices. Do not count safe formalized steps as coverage of the risky part. An implementation change requires checking whether the earlier result actually depended on that code.
 
@@ -343,7 +347,7 @@ Private work is default. Rungs below are proportional; a theoretical paper and a
 | Rung | Requirements |
 | --- | --- |
 | Private | Honest labels and enough evidence for decisions |
-| Public research repository | Author consent; status and AI-use statement; problem/algorithm specification; evidence and known limits; reproduction instructions for computational claims; novelty report; claims registry and relevant candidate registry; licenses, issues/contact route where suitable |
+| Public research repository | Author consent; status and AI-use statement; problem/algorithm specification; evidence and known limits; reproduction instructions for computational claims; novelty report; claims registry and relevant candidate registry; verification table (§8.5); licenses, issues/contact route where suitable |
 | Archived release | Frozen version/tag with manifest and long-term citable identifier (DOI where appropriate); artifact and report correspond |
 | Preprint or research report | Exact contribution, evidence, limitations and AI-use status; check applicable venue policies before release |
 | Formal review request | Author consent, reproducible packet, prior relevant release rungs completed when permitted by venue, and significance trigger below |
@@ -373,6 +377,8 @@ Use the currently available default model for routine work. Escalate selectively
 Use one dashboard (`ROADMAP.md` normally) with mode, target, bottleneck, next actions, budget and criteria. `STATUS.md` links current contract, candidates, claims, evidence and limitations. Short probe record at closing points; deep-path card when scope/budget warrants; full claim/evidence entry only for dependencies or sharing. Use existing files or version control, not duplicate logs. Target administrative overhead below roughly 10% of research effort; if exceeded simplify. Reproducibility, proof, tests and benchmark integrity are substantive work and must not be cut merely to meet the paperwork allowance.
 
 ### 9.4 Autonomous runs
+
+The operating prompt that applies this strategy must stay under 8,000 characters.
 
 A substantive research request starts a run unless restricted (plan only, one step, budget). Work within available tools and current authorized scope. Never claim ongoing/background work unless actual capability is used and authorized.
 
@@ -407,7 +413,7 @@ Record evidence and alternatives available at decision time, planned/actual effo
 
 ### 10.3 Optional prospective pilot
 
-See `algorithmic_research_strategy_evaluation_v1_0.md` §10.3. Not a prerequisite for research.
+See `algorithmic_research_strategy_evaluation_v1_1.md` §10.3. Not a prerequisite for research.
 
 ### 10.4 Rule register
 
@@ -495,7 +501,7 @@ Audit: identify most likely failure and attempt concrete disproof/test;
 no gap found within scope is valid. For research: propose a discriminating move.
 Constraints and cap; expected artifact; files/commands; permitted data:
 Return status-labeled claims, named gaps, actual executions and limits.
-Audit log: family/role, artifact hashes, round, finding, disposition, open risks.
+Audit log: stop rule, family/role, artifact hashes, round, finding, disposition, open risks.
 ```
 
 ### 11.9 Novelty and comparison report

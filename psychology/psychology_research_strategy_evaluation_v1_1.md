@@ -1,8 +1,10 @@
 # Evaluating the scientific psychology research strategy
 
-Version 1.0 · 16 December 2026
+Version 1.1 · 16 December 2026
 
-This optional companion evaluates the [strategy](psychology_research_strategy_v1_0.md) as a research workflow. (~) It is an unsourced policy design, not a validated intervention. A small pilot can reveal ambiguity, costs and missed safeguards; it cannot establish causal superiority over a simpler workflow or that a theory is empirically true. Evaluating the policy does not exempt the evaluator from applicable research ethics or data requirements. The operating strategy does not depend on completing a pilot.
+*Version 1.1: consistency corrections and updated cross-references.*
+
+This optional companion evaluates the [strategy](psychology_research_strategy_v1_1.md) as a research workflow. (~) It is an unsourced policy design, not a validated intervention. A small pilot can reveal ambiguity, costs and missed safeguards; it cannot establish causal superiority over a simpler workflow or that a theory is empirically true. Evaluating the policy does not exempt the evaluator from applicable research ethics or data requirements. The operating strategy does not depend on completing a pilot.
 
 ## 1. Evaluation questions
 

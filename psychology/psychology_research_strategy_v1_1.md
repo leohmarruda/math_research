@@ -1,6 +1,8 @@
 # A strategy for scientific psychology research
 
-Version 1.0 · 16 December 2026
+Version 1.1 · 16 December 2026
+
+*Version 1.1: consistency corrections and updated cross-references.*
 
 This guide is for an independent researcher or small team, possibly using AI. It covers conceptual and theoretical psychology, evidence synthesis, modeling, measurement, and empirical research. The default is to exploit existing evidence and develop discriminating explanations before commissioning new data collection, when that route can answer the question. It is not a clinical practice manual, a statistical cookbook, or a substitute for ethics review or domain expertise.
 
@@ -37,7 +39,7 @@ Choose a mode for the next increment rather than assigning one permanent mode to
 
 A contribution can be a synthesis, mechanism, competing account, measurement advance, negative result, scope restriction or useful protocol. A credible protocol is a design contribution, not an empirical result. A more coherent vocabulary may be valuable without an empirical discovery; name the contribution accordingly.
 
-Change mode when the question or obligation changes. Record why, what carries over, which evidence becomes stale, and what remains untested. Do not relabel an unsuccessful confirmatory test as exploration to erase its outcome. A planned exploratory follow-up is legitimate if the original test remains visible.
+Change mode when the question or obligation changes. Choosing the mode of the next increment is routine; changing the agreed mode of the project is a reserved decision (§8). Record why, what carries over, which evidence becomes stale, and what remains untested. Do not relabel an unsuccessful confirmatory test as exploration to erase its outcome. A planned exploratory follow-up is legitimate if the original test remains visible.
 
 ### 1.1 Feasibility for independent research
 
@@ -237,7 +239,7 @@ For a quick question answer directly. For research runs, reconcile existing STAT
 
 Stop at requested scope or budget; a reserved researcher decision; ethics/access/competence gate; no feasible independent action; nothing better than consolidation or parking; or a context/output boundary. Park a blocked branch and advance independent authorized work if useful. Do not promise future execution. Handoff gives exact next increment, files, assumptions, blocked evidence and decision needed.
 
-**Reserved decisions:** substantive changes to agreed objective, thesis or research mode beyond delegation; originality/priority and final authorial claims; materially changing a registered or approved protocol; adopting/leaving accountable profile; human participation or access to restricted data; contacting others, registration, sharing, submission or publication; destructive changes to protected or circulated records. An agent can prepare recommendations or drafts, not grant ethical clearance or sign off for the author.
+**Reserved decisions:** substantive changes to agreed objective, thesis or research mode beyond delegation; originality/priority and final authorial claims; withdrawing a central claim, or narrowing it in a way that changes the title, abstract or thesis; materially changing a registered or approved protocol; adopting/leaving accountable profile; human participation or access to restricted data; contacting others, registration, sharing, submission or publication; deleting or overwriting circulated packets or protected or archived records. An agent can prepare recommendations or drafts, not grant ethical clearance or sign off for the author.
 
 ## 9. Ethics, data governance and AI limits
 
@@ -258,7 +260,7 @@ Maintain independent dimensions for consequential claims:
 | Role/text | Definition, empirical phenomenon, association, mechanism, prediction, causal effect, interpretation, recommendation |
 | Warrant | Stipulated; proposed; derived within model; exploratory observation; empirically supported within scope; mixed/contested; not tested; inconclusive; contradicted; withdrawn |
 | Conditions | Population, setting, measure, model, assumptions, dependencies and exposure status |
-| Source/analysis | Primary sections checked; secondary checked; abstract only; unverified; code executed/not executed; dataset/version and coverage |
+| Source/analysis | Primary sections checked; secondary checked; abstract/metadata only; recalled/unverified; code executed/not executed; dataset/version and coverage |
 | Review | Self-check, model audit, independent specialist check, computational reproduction, new-data replication, peer review (each with scope/version) |
 | Novelty/dissemination | §5.3 verdict/date; private, circulated, preprint, submitted, published, corrected |
 
@@ -358,6 +360,6 @@ The references below were located and relevant descriptions or sections checked 
 
 ## Companion documents
 
-- [Operating prompt](psychology_research_prompt_v1_0.md)
-- [Project file organization](psychology_project_file_organization_v1_0.md)
-- [Strategy evaluation](psychology_research_strategy_evaluation_v1_0.md)
+- [Operating prompt](psychology_research_prompt_v1_1.md)
+- [Project file organization](psychology_project_file_organization_v1_1.md)
+- [Strategy evaluation](psychology_research_strategy_evaluation_v1_1.md)

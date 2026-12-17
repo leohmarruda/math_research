@@ -1,8 +1,10 @@
 # Organizing a scientific psychology research project
 
-Version 1.0 · 16 December 2026
+Version 1.1 · 16 December 2026
 
-This convention supports the [research strategy](psychology_research_strategy_v1_0.md). A collaborator should be able to identify the current research question, theory or claim, empirical support and limitations, methods, access authorization, next step, and the exact version reviewed. Use a small working tree and add records only when they serve a scientific, ethical or reproducibility purpose.
+*Version 1.1: consistency corrections and updated cross-references.*
+
+This convention supports the [research strategy](psychology_research_strategy_v1_1.md). A collaborator should be able to identify the current research question, theory or claim, empirical support and limitations, methods, access authorization, next step, and the exact version reviewed. Use a small working tree and add records only when they serve a scientific, ethical or reproducibility purpose.
 
 ## 1. Give each kind of record one home
 
@@ -62,7 +64,7 @@ Use a bibliography database if already in use; otherwise Markdown suffices. Stor
 
 ```text
 Source ID / citation / version / DOI / relevant locator:
-Access (primary relevant sections / secondary / abstract only / unverified):
+Access (primary relevant sections / secondary / abstract or metadata only / recalled or unverified):
 Study ID / dataset overlap / aim / design / population / recruitment / units:
 Construct and instrument versions / procedure / comparison / analysis:
 Effect estimate, uncertainty or qualitative finding / exact table or passage:

@@ -1,6 +1,8 @@
 # A general strategy for mathematical research
 
-*Version 1.10, 2026-12-13. Covers problem solving, theory building, and exploratory research. A research operating policy, not a validated predictor of mathematical breakthroughs. Changes are listed in §12. Pilot, rule register, pilot templates, version history and Appendix A are in `math_research_strategy_evaluation_v1_10.md`.*
+*Version 1.11, 2026-12-16. Covers problem solving, theory building, and exploratory research. A research operating policy, not a validated predictor of mathematical breakthroughs. Changes are listed in §12. Pilot, rule register, pilot templates, version history and Appendix A are in `math_research_strategy_evaluation_v1_11.md`.*
+
+*Version 1.11: consistency corrections and updated cross-references.*
 
 **Purpose:** spend limited research effort on consequential, checkable mathematical progress: solving problems, developing useful concepts and theories, and discovering which questions and structures deserve further work. Preserve room for difficult, unconventional ideas and for exploration whose conclusions cannot be predicted in advance.
 
@@ -504,6 +506,8 @@ For each significant claim, maintain:
 
 (+) Publication and correctness are different dimensions. Formal verification also requires checking that the formal statement matches the intended theorem, and identifying the assumptions and trusted components.
 
+Claim labels used in working text: `[proved here]` (each nontrivial step re-derived, hypotheses and at least one boundary case checked; a self-check, not independent verification), `[argument with gaps: ...]`, `[conjecture]`, `[observation: scope]`, `[cited: source, location]`, `[recalled, unverified]`, `[refuted: ...]`. State extra conditions explicitly.
+
 ### 8.2 Prioritize verification by dependency and consequence
 
 Use a dependency graph, not just a count of unreviewed results. A central unchecked lemma supporting many claims deserves attention before an isolated minor observation.
@@ -731,11 +735,11 @@ Separate "not achieved by the checkpoint" from "mathematically impossible", and 
 
 ### 10.3 Bounded prospective pilot
 
-Moved to `math_research_strategy_evaluation_v1_10.md` (same section number). Optional policy evaluation, needed only when evaluating the strategy itself (§9.3). Lightweight and accountable research do not require it.
+Moved to `math_research_strategy_evaluation_v1_11.md` (same section number). Optional policy evaluation, needed only when evaluating the strategy itself (§9.3). Lightweight and accountable research do not require it.
 
 ### 10.4 Rule register
 
-Moved to `math_research_strategy_evaluation_v1_10.md` (same section number). The basis of each rule and what would count against it in a pilot.
+Moved to `math_research_strategy_evaluation_v1_11.md` (same section number). The basis of each rule and what would count against it in a pilot.
 
 ## 11. Templates
 
@@ -814,11 +818,11 @@ Moved to `math_research_strategy_evaluation_v1_10.md` (same section number). The
 
 ### 11.5 Pilot pre-registration block
 
-Moved to `math_research_strategy_evaluation_v1_10.md` (same section number). Template for the pilot (§10.3).
+Moved to `math_research_strategy_evaluation_v1_11.md` (same section number). Template for the pilot (§10.3).
 
 ### 11.6 Pilot end assessment
 
-Moved to `math_research_strategy_evaluation_v1_10.md` (same section number). Template for the pilot (§10.3).
+Moved to `math_research_strategy_evaluation_v1_11.md` (same section number). Template for the pilot (§10.3).
 
 ### 11.7 Optional concept / exploration record
 
@@ -882,7 +886,7 @@ YAML or JSON at the repository root. Minimal record, one per claim:
     <exact statement, notation as in the manuscript>
   hypotheses: [<ids>]
   depends_on: [<ids>, including cited external results]
-  status: claimed-proof           # or claimed-proof-with-open-items / conjecture / cited / observation / convention
+  status: claimed-proof           # or claimed-proof-with-open-items / argument-with-gaps / conditional / refuted / conjecture / cited / observation / convention
   verification:                   # by kind; list what each kind covers
     read: [<steps checked only by reading>]
     symbolic: [<identities>]
@@ -900,7 +904,7 @@ Add a header with title, authors, version, DOI, repository, status and AI-use st
 
 ### Changes
 
-Current and previous issue only. The full version history is in `math_research_strategy_evaluation_v1_10.md`.
+Current and previous issue only. The full version history is in `math_research_strategy_evaluation_v1_11.md`.
 
 | Version | Main changes |
 | --- | --- |
@@ -921,4 +925,4 @@ Checked during v1.2, not re-browsed since. They support only the narrow points a
 
 ## Appendix A. Retrospective review protocol
 
-Moved to `math_research_strategy_evaluation_v1_10.md` (same section numbers, A.1–A.9). It is an optional protocol for retrospective review of the policy, not part of ordinary research.
+Moved to `math_research_strategy_evaluation_v1_11.md` (same section numbers, A.1–A.9). It is an optional protocol for retrospective review of the policy, not part of ordinary research.

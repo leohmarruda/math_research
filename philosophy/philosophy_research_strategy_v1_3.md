@@ -1,8 +1,10 @@
 # A strategy for analytic philosophy research
 
-Version 1.2 · 13 December 2026
+Version 1.3 · 16 December 2026
 
-This guide is for an individual researcher or a small team. It covers argument assessment, theory building, exploration, and interpretation of philosophical texts. Its aim is to make the question, contribution, and grounds for each conclusion inspectable. The default procedure fits in §0. The [evaluation companion](philosophy_research_strategy_evaluation_v1_2.md) is optional.
+*Version 1.3: consistency corrections and updated cross-references.*
+
+This guide is for an individual researcher or a small team. It covers argument assessment, theory building, exploration, and interpretation of philosophical texts. Its aim is to make the question, contribution, and grounds for each conclusion inspectable. The default procedure fits in §0. The [evaluation companion](philosophy_research_strategy_evaluation_v1_3.md) is optional.
 
 **Evidence convention.** (+) marks a logically established or source-supported point within its stated scope. (~) marks a plausible judgment or proposal whose support is incomplete. (-) marks a speculative claim. Workflow defaults in this suite are (~), unsourced design choices. Claim labels in §8 concern what the work supports. They are independent of priority, novelty, and review status.
 
@@ -27,7 +29,7 @@ This guide is for an individual researcher or a small team. It covers argument a
 
 State a primary contribution for each path. A survey may succeed through an accurate, useful synthesis. A critique needs to identify the premise or inference affected and the resulting loss of support. A new argument needs to identify which reasoning is new and what it establishes. A theory needs a substantive payoff and tests that could expose its limits. An interpretation needs textual evidence and a comparison with the most credible rival reading.
 
-Modes can change. Record which finding prompted the change, what carries forward, and what the revised work must establish. Preserve earlier commitments and outcomes.
+Modes can change. Choosing the mode of the next increment is routine; changing the agreed mode of the project is a reserved decision (§7). Record which finding prompted the change, what carries forward, and what the revised work must establish. Preserve earlier commitments and outcomes.
 
 ## 2. Map the debate and its dependencies
 
@@ -178,7 +180,7 @@ Give the next session the exact argument or question, current files, critical as
 
 **Reserved decisions.** Unless the researcher has delegated a decision explicitly and for the current scope, the following are reserved to the researcher. An autonomous run prepares the material and the options, then stops.
 
-- changing the research question, mode, or the thesis to be defended
+- changing the research question, the agreed project mode, or the thesis to be defended
 - deciding what the manuscript presents as original, or making a priority claim
 - withdrawing a central claim, or narrowing it in a way that changes the title, abstract, or thesis
 - adopting or leaving the accountable profile
@@ -253,7 +255,7 @@ Read the opening and conclusion together. Can a reader state the question, the s
 
 Keep the smallest reusable artifact for the outcome. A critique needs the target, exact defect, and scope. A subsumed proposal needs the comparison and any distinct contribution. An interpretive result needs locators and competing readings. A new conceptual distinction needs the cases or arguments it changes. An inconclusive probe needs the question, checked terrain, missing evidence, and useful reentry condition. The original effort is not a reason to generate a publication.
 
-For workflow evaluation, use the [evaluation companion](philosophy_research_strategy_evaluation_v1_2.md). A successful project and an effective allocation rule are different claims.
+For workflow evaluation, use the [evaluation companion](philosophy_research_strategy_evaluation_v1_3.md). A successful project and an effective allocation rule are different claims.
 
 ## 11. Minimal templates
 
@@ -293,6 +295,6 @@ Reviewer or tool / date:
 
 ## 12. Companion documents
 
-- [Operating prompt](philosophy_research_prompt_v1_2.md)
-- [Project file organization](philosophy_project_file_organization_v1_2.md)
-- [Evaluation protocol](philosophy_research_strategy_evaluation_v1_2.md)
+- [Operating prompt](philosophy_research_prompt_v1_3.md)
+- [Project file organization](philosophy_project_file_organization_v1_3.md)
+- [Evaluation protocol](philosophy_research_strategy_evaluation_v1_3.md)

@@ -1,8 +1,10 @@
 # Evaluating the analytic philosophy research strategy
 
-Version 1.2 · 13 December 2026
+Version 1.3 · 16 December 2026
 
-This optional companion tests the [strategy](philosophy_research_strategy_v1_2.md) as a workflow. (~) The protocol is an unsourced design proposal. It is designed to detect failures and compare burdens. A small pilot cannot establish that the strategy causes better philosophy or that it outperforms a feasible baseline.
+*Version 1.3: consistency corrections and updated cross-references.*
+
+This optional companion tests the [strategy](philosophy_research_strategy_v1_3.md) as a workflow. (~) The protocol is an unsourced design proposal. It is designed to detect failures and compare burdens. A small pilot cannot establish that the strategy causes better philosophy or that it outperforms a feasible baseline.
 
 ## 1. Evaluation questions
 

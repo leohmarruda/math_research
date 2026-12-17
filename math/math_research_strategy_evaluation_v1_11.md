@@ -1,6 +1,8 @@
 # Evaluating the mathematical research strategy
 
-*Companion to `math_research_strategy_v1_10.md` (the core strategy). Version 1.10, 2026-12-13. Optional: this file is needed only to evaluate or tune the strategy itself, not to do mathematics. Section numbers match the core file; references such as §7.5, §8.3 or §9.3 point to the core file, and §10.3 to §10.4, §11.5, §11.6, §12 and Appendix A are here.*
+*Companion to `math_research_strategy_v1_11.md` (the core strategy). Version 1.11, 2026-12-16. Optional: this file is needed only to evaluate or tune the strategy itself, not to do mathematics. Section numbers match the core file; references such as §7.5, §8.3 or §9.3 point to the core file, and §10.3 to §10.4, §11.5, §11.6, §12 and Appendix A are here.*
+
+*Version 1.11: consistency corrections and updated cross-references.*
 
 ## 10. Harvest and assess the policy itself (continued)
 

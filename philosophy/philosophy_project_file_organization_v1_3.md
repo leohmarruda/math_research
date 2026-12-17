@@ -1,8 +1,10 @@
 # Organizing an analytic philosophy research project
 
-Version 1.2 · 13 December 2026
+Version 1.3 · 16 December 2026
 
-This convention supports the [research strategy](philosophy_research_strategy_v1_2.md). A new collaborator should be able to locate the exact thesis, argument, source evidence, strongest unresolved objection, current priority, and any draft already circulated. Use existing project names and omit unused folders.
+*Version 1.3: consistency corrections and updated cross-references.*
+
+This convention supports the [research strategy](philosophy_research_strategy_v1_3.md). A new collaborator should be able to locate the exact thesis, argument, source evidence, strongest unresolved objection, current priority, and any draft already circulated. Use existing project names and omit unused folders.
 
 ## 1. Choose one home for each record
 
@@ -49,7 +51,7 @@ A Markdown table suffices for early work. If citation tooling is already in use,
 
 | Source key | Reading status | Locator and version | What it supports | Unresolved issue |
 | --- | --- | --- | --- | --- |
-| Author–year | Primary passage checked, secondary passage checked, metadata only, or unverified | Exact edition and page or section | Attribution, competing reading, or precursor, with claim ID if used | Missing passage, rival reading, or later version |
+| Author–year | Primary passage checked, secondary passage checked, abstract/metadata only, recalled/unverified, or original construction | Exact edition and page or section | Attribution, competing reading, or precursor, with claim ID if used | Missing passage, rival reading, or later version |
 
 Give paraphrases, quotations, and interpretations separate labels in reading notes when confusion is possible. Link to external copies and include copies in shared packets only when distribution is authorized. Preview and abstract evidence can support access status and search leads. Record which central claims still require full-text inspection.
 

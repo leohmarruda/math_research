@@ -1,6 +1,6 @@
 # Models, agents and computation
 
-Version 1.0 · 16 December 2026. Applies to every project. It decides who does the work and where it runs; the area guidelines decide what counts as evidence. Approved project budgets and protocols prevail. Thresholds are starting defaults, not measured optima.
+Version 1.1 · 16 December 2026. Applies to every project. It decides who does the work and where it runs; the area guidelines decide what counts as evidence. Approved project budgets and protocols prevail. Thresholds are starting defaults, not measured optima.
 
 ## 1. Use the cheapest tier that can do the task reliably
 
@@ -13,6 +13,7 @@ Version 1.0 · 16 December 2026. Applies to every project. It decides who does t
 | Fable | only when the author asks |
 | OpenAI (Sol, Astra) | manual only, see §3 |
 
+- Exception: editing an already reviewed, stable manuscript stays on Sonnet, even before sharing; the review is what needs Opus.
 - Escalate on a concrete trigger, not on difficulty alone: two failed or uninformative attempts; a newly proved or load-bearing claim; a release. At most once per path per checkpoint.
 - Give the expensive model a bounded packet (one question, the relevant statements, what was tried), not the whole project.
 - Come back down once the hard step is done. If a session is already on Opus, delegate mechanical work to cheaper agents.
