@@ -1,6 +1,6 @@
-# Organizing a mathematical research project (v1.2)
+# Organizing a mathematical research project (v1.3)
 
-*v1.2, 2026-12-11: §8 gives homes to the verification and dissemination records of strategy v1.8–v1.9 (audit logs, novelty reports, verification tables, status banner, claims file) and to session and model handoffs; §9 adds the session-start routine and what to attach to a new session; new §10 on publication repositories. Earlier section numbers unchanged. v1.1, 2026-11-10: added §8; the maintenance routine became §9.*
+*v1.3, 2026-12-13. Aligns optional proof artifacts and review records with strategy v1.10 (§8.5). Earlier section numbers are unchanged.*
 
 This is a reusable convention for projects that combine mathematical writing, exploratory notes, computation, external sources, and review. Adapt the directory names to the size of the project. The governing rule is that a new collaborator should be able to find the current claim, its proof, its evidence, its open gaps, and earlier versions without guessing which file is authoritative.
 
@@ -17,6 +17,7 @@ project/
   notes/                    # Working lemmas, examples, failed approaches
   reports/                  # Audits, comparisons, review responses
   scripts/                  # Source code for calculations and figures
+  formal/                   # Optional, only for selected proof-assistant work (§8)
   data/                     # Inputs, certificates, and reproducible results
   references/               # Papers and other external source material
   deliverables/             # PDFs and immutable packets sent to others
@@ -103,9 +104,12 @@ If the project follows a research strategy that uses probe cards, path cards, re
 | Handoffs sent to other models | `notes/<line>/handoff_<model>_<date>.md` |
 | Novelty reports | `reports/novelty/<claim>_<search date>.md` |
 | Verification table | next to the manuscript it covers, for example `manuscripts/<line>/verification.md`, linked from `STATUS.md` |
+| Selected Lean work | `formal/<line>/` or an existing project path. Link the exact declaration and evidence from the claim or verification table. |
 | Status banner | top of `README.md`, and on the first page of the manuscript once shared |
 | Claims file | `claims.yaml` at the repository root, kept in step with the manuscript, which governs if they disagree |
 | Session handoff | `HANDOFF.md` at the root, replaced at each handoff; earlier ones live in Git history or `archive/logs/` |
+
+**Lean evidence.** Create no empty project, placeholder proof or separate deferral log. Use Lean only during final manuscript review or for a critical or key result under strategy §8.5. Keep the source, pinned toolchain and dependencies, reproduction command, build result and axiom review together. In the existing claim entry or verification table, name the manuscript version and any mismatch in assumptions or conclusion. Distinguish statement only, incomplete attempt and checked proof. Mark affected coverage stale after changes until rechecked. Keep historical packets intact.
 
 Once a record is published, its maintained copy moves to the publication repository (§10).
 
@@ -129,7 +133,7 @@ public_repos/<repo-name>/
   claims.yaml                    # Machine-readable claims
   checks/                        # Symbolic and small computational checks
   numerical/                     # Numerical campaigns: scripts, README, results
-  formal/                        # Proof-assistant code with build log, axiom audit and checksums
+  formal/                        # Optional, only for included formal work. Include build and axiom evidence for proofs.
   LICENSE, LICENSE-CC-BY-4.0.md  # Licence for code and licence for text
   CITATION.cff, .zenodo.json     # Citation and archive metadata
 ```

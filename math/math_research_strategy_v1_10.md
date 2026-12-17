@@ -1,6 +1,6 @@
 # A general strategy for mathematical research
 
-*Version 1.9, 2026-12-11. Covers problem solving, theory building, and exploratory research. A research operating policy, not a validated predictor of mathematical breakthroughs. Changes are listed in §12. Pilot, rule register, pilot templates, version history and Appendix A are in `math_research_strategy_evaluation_v1_9.md`.*
+*Version 1.10, 2026-12-13. Covers problem solving, theory building, and exploratory research. A research operating policy, not a validated predictor of mathematical breakthroughs. Changes are listed in §12. Pilot, rule register, pilot templates, version history and Appendix A are in `math_research_strategy_evaluation_v1_10.md`.*
 
 **Purpose:** spend limited research effort on consequential, checkable mathematical progress: solving problems, developing useful concepts and theories, and discovering which questions and structures deserve further work. Preserve room for difficult, unconventional ideas and for exploration whose conclusions cannot be predicted in advance.
 
@@ -50,7 +50,7 @@ Use this section during work. Consult later sections when a decision needs more 
    - Save the mathematical finding, its scope, its uncertainty and the next action.
    - Update only the affected map entries.
    - Use the short probe card; add detail only when dependency, resource, or review needs justify it (§9.3).
-9. **Verify and disseminate in proportion (§8.5–§8.6).** Before a claim leaves private status, run the self-verification ladder on its critical steps, then publish it with its actual review evidence. Request external review only when a §8.6 trigger holds.
+9. **Verify and disseminate in proportion (§8.5–§8.6).** Check critical steps throughout development. Use Lean only for a key result or during final manuscript review (§8.5). Before sharing, document applicable checks and respect the author decision (§9.4, S2). Request external review only on a §8.6 trigger.
 
 **Terms used below:**
 
@@ -512,7 +512,7 @@ By default, do not build a long chain of unconditional claims on an unchecked cr
 
 For theory building, also check that intended examples satisfy definitions, exclusions are justified, hypotheses are satisfiable, and the claimed consequence is not simply assumed. For exploration, verify surprising examples and distinguish exhaustive search from selected samples.
 
-For each critical step, identify a plausible error and the cheapest credible check. Repeated reading is not automatically independent verification. A new derivation, an adversarial example, a separate implementation or a formalization may each provide different evidence. There is no universal rule that one audit is enough or that a third is useless.
+For each critical step, identify a plausible error and the cheapest credible check. Repeated reading is not automatically independent verification. A new derivation, an adversarial example, a separate implementation or, when eligible under §8.5, a formalization may each provide different evidence. There is no universal rule that one audit is enough or that a third is useless.
 
 ### 8.3 Computation can participate in proof
 
@@ -530,19 +530,38 @@ Passing many checks does not substitute for establishing coverage and soundness.
 
 ### 8.4 Review packets
 
-Prepare one precise statement, its proof, a dependency list, a comparison with prior work and explicit questions for the reviewer. Under the working premise, also attach the novelty report (§11.9), the verification table (§8.5) and the status banner (§11.10), and ask one exact question: the packet should let a reviewer decide within minutes whether to engage. Formalize when the expected benefit justifies the cost, in the risk-first order of §8.5, rather than formalizing every exploratory result.
+Prepare one precise statement, its proof, a dependency list, a comparison with prior work and explicit questions for the reviewer. Under the working premise, also attach the novelty report (§11.9), the verification table (§8.5) and the status banner (§11.10), and ask one exact question: the packet should let a reviewer decide within minutes whether to engage. Include formal evidence only for the scope actually checked (§8.5).
 
 ### 8.5 Self-produced verification ladder
 
-Under the working premise (Scope), the first layers of verification are the researcher's job. Apply them to claims that will be shared or that other work depends on (§8.2), in this order. Each layer catches different errors; none substitutes for a later one.
+Use steps 1–3 as appropriate during development. Before dissemination, complete the statement and adversarial audits, report applicable computational checks, prepare the verification table and reach the author decision. **Step 4 is optional.** Its timing rule also applies to autonomous runs and review handoffs.
 
 1. **Statement audit.** Compare the theorem as stated with the title, the abstract and any claim to settle a named problem: quantifiers, genericity conditions, hidden or conditional hypotheses, and whether the proof establishes the stated theorem or a weaker one. (~) This is a frequent failure of AI-assisted manuscripts and the cheapest to check.
 2. **Adversarial audit.** Give a reviewer agent the full proof and its dependencies, without persuasive framing, and ask it to find a counterexample, a gap or an unjustified step (§9.2). Audit each critical step separately and the whole manuscript once. Log every objection and its resolution (fixed, rebutted with an argument, or open) in an audit log (§11.8). Fix the stop rule before the first round; default: two consecutive clean rounds after the last substantive change, by reviewers from at least two model families. (~) Same-family reviewers share blind spots; different families reduce the correlation without removing it. Record the result as "adversarial audit", never as independent verification.
 3. **Computational checks.** Symbolic verification of identities and estimates; counterexample searches over random, degenerate and adversarial inputs, with their scope reported (§6, §8.3).
-4. **Formalization, risk first.** Formalize the step trusted least, not the step easiest to formalize. (~) Formalizing routine algebra while limits, compactness, genericity or gluing arguments stay informal adds little evidence and can mislead readers. Publish a **verification table** classifying every step of the main proof as formally checked (with a statement-fidelity note, §8.1), computationally checked (scope), audited only, or unchecked. A complete formal proof reduces what an outside reader must check to the formal statement and the trusted base; it is the only layer here that removes the need to trust the author.
+4. **Decide whether to use Lean.** Apply the two cases below before ranking formalization targets. Skipping Lean is compatible with every dissemination rung. An unresolved mathematical gap still needs repair or an explicit qualification.
 5. **Author vouching gate.** (~) Before a claim leaves private status, the researcher should be able to state its core mechanism in a paragraph and defend the weakest step in the verification table. If not, publish it labeled "AI-generated argument, not vouched for by the author", or hold it.
 
-Completing the ladder is process evidence, not proof of correctness (§6.1). Record which layers ran and what each found. An error later found by a reader in a step the table marked as checked counts against the ladder (§10.4).
+**When to use Lean or another proof assistant**
+
+During exploration and early proof development, work on paper by default. Check quantifiers, try to break the claim at a boundary, reconstruct a difficult inference or run a targeted calculation. Skip setup, statement translation and proof scripts for changing drafts. A checkpoint, self-check, audit request or available tool alone never warrants formalization.
+
+Consider a formal proof only in either of these cases.
+
+- **Final manuscript review.** A complete draft exists, its main statements and proof structure are stable, and the purpose is a last correctness check before release or resubmission. Select the most consequential remaining uncertainty. Routine final edits need no Lean work.
+- **Critical or key result.** Even early in a project, a precisely stated result may determine whether the main argument survives, support several substantial conclusions or decide whether to invest in a research direction. Name what would change if it failed. A routine dependency or difficulty alone does not qualify.
+
+In either case, compare the expected gain with the best cheaper check and the likely cost of rewriting (§5, B4). If Lean wins, use the existing increment record for the reason, exact target and effort cap. Start with the smallest statement that captures the risk. Stop when the question is resolved, the cap is reached or the statement changes materially. Reassess before expanding scope. If the proof is in flux, isolate a stable key lemma or defer.
+
+(~) Early formalization can expose a hidden hypothesis before downstream work accumulates. For example, a compactness lemma used by three main theorems may merit an early check if a missing hypothesis would invalidate all three. If the topology is still changing, first try a counterexample in each candidate topology. Translating routine algebra does little to resolve the compactness question.
+
+**Verification table**
+
+For each main proof step, identify the claim version, evidence and remaining uncertainty. Allow multiple kinds of evidence per step. Distinguish reading, adversarial audit, computational checks with scope, formal proof and unchecked steps. If no Lean proof was used, one entry of “none” for formal coverage suffices. No separate deferral log is needed.
+
+Count a formal proof only for the exact statement successfully checked. Link the declaration, source revision, toolchain, build result and axiom review. Compare quantifiers, domains, hypotheses and conclusion with the manuscript (§8.1). Identify placeholders, extra assumptions and unproved dependencies. A statement alone or an unfinished script supplies no proof evidence. A proof using stronger assumptions covers only that conditional result. Recheck affected entries after a statement, definition or dependency changes before carrying coverage forward.
+
+Record which checks ran and what each found. Completing the process does not establish correctness (§6.1). An error later found in a step marked as checked counts against the ladder (§10.4).
 
 ### 8.6 Dissemination and external review
 
@@ -569,13 +588,13 @@ Checked results need not wait for reviewers who may never come, and unreviewed c
 **Machine-readable records (v1.8.1).** (~) A growing share of mathematics is produced and read by AI systems, so publish results in a form an agent can use without parsing a PDF:
 
 - **Claims file.** One record per definition, hypothesis, theorem, lemma and observation: exact statement, dependencies, status (§8.1), verification by kind, open items, novelty verdict and links (§11.11). Keep it in step with the manuscript; the manuscript governs if they disagree.
-- **Formal statement.** Where feasible, state the main result or the problem it addresses in a proof assistant, and contribute the statement of an open problem to a shared registry of formal conjectures under its honest category (open until a proof is accepted). A formal statement is far cheaper than a formal proof, and it turns the problem into a target that independent provers can attack, which is verification that does not depend on reviewers' time. Check statement fidelity against the source (§8.1) and record the fidelity questions.
+- **Optional formal statement.** At publication, a stable problem statement may be useful in a shared registry even when no proof is available. Check fidelity, label it “statement only” and preserve its actual open or conditional status. Registry submission requires the researcher’s decision (§9.4, S2). It creates no early proof obligation.
 - **Negative results.** Record counterexamples, refuted conjectures, gaps found in published arguments and dead ends, with their scope (§10.1). They are cheap to publish and spare later work.
 - **Status on every claim.** A claim published without its status can be cited or learned as settled fact. Status travels with each record, not only in the banner.
 
 **Corrections.** Correct published errors in the repository and in a new archived version, and record the error; never silently replace a version.
 
-**Strongest objection:** self-produced verification can turn into ritual: AI audits correlated with the generating model, formalization of the safe parts, and public posting that adds unrefereed claims to the volume overwhelming experts. Responses: the statement audit and risk-first formalization target known failure points; the verification table makes unchecked steps visible; status labels and the trigger rule keep requests scarce; the working premise has a revisit condition. (-) Untested: that public posting with these labels yields more useful checking by readers than not posting.
+**Strongest objection:** self-produced verification can turn into ritual: AI audits correlated with the generating model, formalization of the safe parts, and public posting that adds unrefereed claims to the volume overwhelming experts. Responses: the statement audit and selective formalization under §8.5 target known failure points; the verification table makes unchecked steps visible; status labels and the trigger rule keep requests scarce; the working premise has a revisit condition. (-) Untested: that public posting with these labels yields more useful checking by readers than not posting.
 
 ## 9. Work allocation and AI use
 
@@ -646,7 +665,7 @@ Document only information that supports decisions, verification or reuse. A fail
 
 1. Check `STATUS.md`, `ROADMAP.md` and the claims they cite against each other, and resolve inconsistencies or flag them.
 2. Re-rank the priorities on current evidence and apply B4 to the top item, so that a new session does not simply inherit the last session's order.
-3. Reorganize files following the light maintenance routine of the file-organization convention (v1.2, its §9): promote useful notes, mark or archive superseded drafts, fix stale links, and remove duplicates. Record changes only, stay within the overhead allowance, and never edit a frozen packet.
+3. Apply the file convention (v1.3, §9) to active material. Repair misleading links or status conflicts now. Defer general housekeeping until due. Never edit a frozen packet.
 
 Then start the run.
 
@@ -659,7 +678,7 @@ Then start the run.
 1. Self-check new claims and record their status (§8.1); fill in the probe card's completion fields (§11.1).
 2. Update the dashboard (§9.3), normally `ROADMAP.md` and `STATUS.md`, with changes only. The overhead allowance still applies: frequent closing points call for shorter records, not more of them.
 3. Re-rank the active items on current evidence (§5). Apply B4 to the top candidate against the best alternative, including consolidate, park and close. Apply B3 when recent increments only tuned constants, examples or formalism. In accountable use, classify the checkpoint (B1) and apply B2.
-4. Record the selected increment, its reason, artifact, completion criterion and effort cap in a line or two, then start it.
+4. Check the stop conditions before starting the selected increment. For proposed Lean work, apply §8.5 first. If it does not qualify, select the best remaining check or research increment. Record the chosen increment, reason, artifact, completion criterion and effort cap in a line or two, then proceed unless a stop applies.
 
 **Stop conditions.** The run stops and reports to the researcher only when one of these holds:
 
@@ -712,11 +731,11 @@ Separate "not achieved by the checkpoint" from "mathematically impossible", and 
 
 ### 10.3 Bounded prospective pilot
 
-Moved to `math_research_strategy_evaluation_v1_9.md` (same section number). Optional policy evaluation, needed only when evaluating the strategy itself (§9.3). Lightweight and accountable research do not require it.
+Moved to `math_research_strategy_evaluation_v1_10.md` (same section number). Optional policy evaluation, needed only when evaluating the strategy itself (§9.3). Lightweight and accountable research do not require it.
 
 ### 10.4 Rule register
 
-Moved to `math_research_strategy_evaluation_v1_9.md` (same section number). The basis of each rule and what would count against it in a pilot.
+Moved to `math_research_strategy_evaluation_v1_10.md` (same section number). The basis of each rule and what would count against it in a pilot.
 
 ## 11. Templates
 
@@ -795,11 +814,11 @@ Moved to `math_research_strategy_evaluation_v1_9.md` (same section number). The 
 
 ### 11.5 Pilot pre-registration block
 
-Moved to `math_research_strategy_evaluation_v1_9.md` (same section number). Template for the pilot (§10.3).
+Moved to `math_research_strategy_evaluation_v1_10.md` (same section number). Template for the pilot (§10.3).
 
 ### 11.6 Pilot end assessment
 
-Moved to `math_research_strategy_evaluation_v1_9.md` (same section number). Template for the pilot (§10.3).
+Moved to `math_research_strategy_evaluation_v1_10.md` (same section number). Template for the pilot (§10.3).
 
 ### 11.7 Optional concept / exploration record
 
@@ -845,7 +864,7 @@ Use only when the probe or path card does not already hold this information.
 ```markdown
 **Status:** <unrefereed candidate proof / exploratory finding / ...>; review evidence: <§8.1 entries>.
 **AI use:** <which systems did what; what the author checked personally>.
-**Verification:** <link to verification table>; formally checked: <steps>; unchecked: <steps>.
+**Verification:** <table link>. Formal coverage <exact steps or none>. Unchecked <steps or none>.
 **Novelty:** <§4.1 verdict>, search dated <date>; report: <link>.
 **Known weak points:** <list>; report problems at <issue tracker>.
 ```
@@ -867,7 +886,7 @@ YAML or JSON at the repository root. Minimal record, one per claim:
   verification:                   # by kind; list what each kind covers
     read: [<steps checked only by reading>]
     symbolic: [<identities>]
-    lean: [<theorem names>]
+    lean: []                      # checked declarations only, linked to evidence in the verification table
     numerical: <scope>
     adversarial_audit: [<round ids>]
     specialist_review: none
@@ -881,12 +900,12 @@ Add a header with title, authors, version, DOI, repository, status and AI-use st
 
 ### Changes
 
-Current and previous issue only. The full version history is in `math_research_strategy_evaluation_v1_9.md`.
+Current and previous issue only. The full version history is in `math_research_strategy_evaluation_v1_10.md`.
 
 | Version | Main changes |
 | --- | --- |
+| v1.10 (2026-12-13) | Limited Lean to final manuscript review or key results (§8.5). Clarified evidence and autonomous decisions. Added pilot marker F16. Use prompt v1.7, file convention v1.3 and evaluation v1.10. |
 | v1.9 (2026-12-11) | Autonomous runs (§9.4): session-start review and file reorganization, closing points, a roadmap update and review at each one, stop conditions S1–S8 (including a session handoff when a session grows too long), a run report, and the 8,000-character limit on the operating prompt. Checklist step 7 and §9.2 point to it. Evaluation file: failure mode F15 and a rule-register entry. |
-| v1.8.1 (2026-12-09) | Machine-readable records added to §8.6: claims file required at the public-repository rung, formal statements contributed to shared registries where feasible, negative results, status on every claim. Template §11.11. |
 
 As of v1.7 the strategy is split into this core file (§0–§9, working templates, sources) and the evaluation file (pilot, rule register, pilot templates, history, Appendix A). Section numbers are unchanged; moved sections remain as stubs here.
 
@@ -902,4 +921,4 @@ Checked during v1.2, not re-browsed since. They support only the narrow points a
 
 ## Appendix A. Retrospective review protocol
 
-Moved to `math_research_strategy_evaluation_v1_9.md` (same section numbers, A.1–A.9). It is an optional protocol for retrospective review of the policy, not part of ordinary research.
+Moved to `math_research_strategy_evaluation_v1_10.md` (same section numbers, A.1–A.9). It is an optional protocol for retrospective review of the policy, not part of ordinary research.

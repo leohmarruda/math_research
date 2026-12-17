@@ -1,0 +1,13 @@
+test_exemplos (test_calculadora_auditoria.Auditoria.test_exemplos) ... ok
+test_extremos (test_calculadora_auditoria.Auditoria.test_extremos) ... ok
+test_fronteira_e_recuperacao (test_calculadora_auditoria.Auditoria.test_fronteira_e_recuperacao) ... ok
+test_imperfeita (test_calculadora_auditoria.Auditoria.test_imperfeita) ... ok
+test_invalidos (test_calculadora_auditoria.Auditoria.test_invalidos) ... ok
+test_inversao_e_cobertura_exaustiva_pequena (test_calculadora_auditoria.Auditoria.test_inversao_e_cobertura_exaustiva_pequena) ... ok
+test_orcamento (test_calculadora_auditoria.Auditoria.test_orcamento) ... ok
+test_planejamento_minimo (test_calculadora_auditoria.Auditoria.test_planejamento_minimo) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.652s
+
+OK
