@@ -13,7 +13,7 @@ A `high` entry (a rule that would produce wrong research results or unsafe actio
 ## Open
 
 - 2026-12-16 | comp_AI_benchmarking | algorithmic prompt v1_1 | the compsci area fits evaluation-methodology and judge-panel projects poorly (no human-rater section); psychology strategy §4 covers measurement validity | decide whether to add a pointer or a separate area; thin evidence from one project | severity: low
-- 2026-12-16 | phil_CERT, all | model_compute_policy v1_2 §4 | the "local 4 GB GPU" figure and the new larger-GPU clause were written from the review's finding that 7B models ran on a larger card; the author has not confirmed the hardware | author to confirm hardware and the clause | severity: low
+- 2026-12-16 | all | SHARED/local_llm README line 43 | says the tested hardware is an RTX 3050 4 GB; the author states the card is 8 GB | author to confirm which machine was tested and update the README | severity: low
 - 2026-12-16 | comp_psy_AI_psychology | psychology strategy v1_2 §9 | the rule that the author's ratings of AI outputs are researcher judgments, not participant data, is new and untested | author to confirm | severity: low
 
 ## Resolved

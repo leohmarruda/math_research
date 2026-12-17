@@ -1,6 +1,6 @@
 # Models, agents and computation
 
-Version 1.2 · 16 December 2026 (v1.2: model family defined relative to the drafter; handoff batching; OpenAI models as the object of study; queue preconditions; larger owned GPU). Applies to every project. It decides who does the work and where it runs; the area guidelines decide what counts as evidence. Approved project budgets and protocols prevail. Thresholds are starting defaults, not measured optima.
+Version 1.2 · 16 December 2026 (v1.2: model family defined relative to the drafter; handoff batching; OpenAI models as the object of study; queue preconditions; other GPUs the author has access to; local GPU stated as 8 GB). Applies to every project. It decides who does the work and where it runs; the area guidelines decide what counts as evidence. Approved project budgets and protocols prevail. Thresholds are starting defaults, not measured optima.
 
 ## 1. Use the cheapest tier that can do the task reliably
 
@@ -44,7 +44,7 @@ Version 1.2 · 16 December 2026 (v1.2: model family defined relative to the draf
 | under ~2 min | now, in the session |
 | ~2 to 30 min | background, in the session |
 | over ~30 min, or it would block the laptop | `SHARED/overnight/QUEUE.md` |
-| model or memory beyond the local 4 GB GPU | cloud or external GPU, see §5 |
+| model or memory beyond the local GPU (RTX 3050, 8 GB) | cloud or external GPU, see §5 |
 
 - Estimate first; if unsure, time a small sample.
 - Run a smoke test before queuing a long job.
@@ -52,7 +52,7 @@ Version 1.2 · 16 December 2026 (v1.2: model family defined relative to the draf
 - One GPU process and one Lean job at a time.
 - A queue task states project, action, done criterion, cap, GPU and `Model:` (`sonnet` unless §1 justifies `opus`). The worker cannot ask questions, so decide them beforehand.
 - A queue task also states its **preconditions**: every author decision, confirmation or approval it needs. A task with an unmet precondition is not queued; it goes under "Waiting on the author" until the author has answered.
-- A GPU larger than the local 4 GB that the author already has access to at no charge may be used once the project records host, memory and the author's authorization. Renting hardware is §5.
+- The local GPU is an RTX 3050 with 8 GB. Any other GPU the author already has access to at no charge may be used once the project records host, memory and the author's authorization. Renting hardware is §5.
 - Local small models (`SHARED/local_llm`) are for pipeline tests and validated narrow tasks, not for judgments their README warns against.
 
 ## 5. Cloud and paid resources
