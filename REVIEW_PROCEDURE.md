@@ -1,6 +1,6 @@
 # Quarterly guideline review
 
-Run about every three months (next due: 2027-03-16), or earlier if `PENDING.md` has five or more open entries or any `high` one. Use Opus (model policy). The reviewer drafts; the author approves before any guideline is changed.
+Run about every three months (next due: 2027-03-18), or earlier if `PENDING.md` has five or more open entries or any `high` one. Use Opus in Claude Code; in Codex, use the appropriate model under the Codex addendum and record the model actually used. The reviewer drafts; the author approves before any guideline is changed.
 
 ## Steps
 

@@ -1,6 +1,6 @@
 # Organizing an algorithmic research project
 
-*v1.1, 2026-12-16. Adapted from Mathematical Project File Organization v1.3; aligns with Algorithmic Research Strategy v1.1 (header corrected from v1.0). STRATEGY references refer to that strategy. Adds a size limit for `ROADMAP.md` and `STATUS.md` (§2).*
+*v1.2, 2026-12-18. Adapted from Mathematical Project File Organization v1.3; aligns with Algorithmic Research Strategy v1.2. STRATEGY references refer to that strategy. Version references updated; see the strategy for the substantive change.*
 
 The governing rule: a new collaborator should find the exact current task, candidate, guarantees, implementation, evidence, open gaps and historical versions without guessing which copy is authoritative. Use a small layout for small projects; this is a research convention, not a mandatory software architecture.
 

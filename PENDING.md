@@ -12,11 +12,14 @@ A `high` entry (a rule that would produce wrong research results or unsafe actio
 
 ## Open
 
-- 2026-12-16 | comp_AI_benchmarking | algorithmic prompt v1_1 | the compsci area fits evaluation-methodology and judge-panel projects poorly (no human-rater section); psychology strategy §4 covers measurement validity | decide whether to add a pointer or a separate area; thin evidence from one project | severity: low
-- 2026-12-16 | all | SHARED/local_llm README line 43 | says the tested hardware is an RTX 3050 4 GB; the author states the card is 8 GB | author to confirm which machine was tested and update the README | severity: low
 - 2026-12-16 | comp_psy_AI_psychology | psychology strategy v1_2 §9 | the rule that the author's ratings of AI outputs are researcher judgments, not participant data, is new and untested | author to confirm | severity: low
 
 ## Resolved
+
+Addressed in the approved guideline revision of 2026-12-18:
+
+- Human-rater benchmarking: algorithmic strategy and prompt v1_2 now point to construct validity, rater procedures and the psychology strategy when people rate outputs. The evidence still comes from one project; no new area was created.
+- RTX 3050 memory: `nvidia-smi` reported 4,096 MiB on this laptop on 2026-12-18. Compute policy v1_3 and the overnight README now say 4 GB for this machine; other GPUs require recorded host, memory and authorization. `SHARED/local_llm/README.md` already said 4 GB.
 
 Addressed in the guideline revision of 2026-12-16 (math strategy and evaluation v1_12, math prompt v1_9, math file organization v1_4, compute policy v1_2, psychology strategy, prompt and evaluation v1_2, philosophy strategy, prompt, evaluation and file organization v1_4, compsci file organization v1_1, root `CLAUDE.md`, README, `check_guidelines.py`):
 

@@ -1,8 +1,8 @@
 # Evaluating the algorithmic research strategy
 
-*Version 1.1, 2026-12-16. Optional companion to `algorithmic_research_strategy_v1_1.md` (STRATEGY). Adapted from Mathematical Research Strategy Evaluation v1.10. Section numbers preserve corresponding references. This file is not required for ordinary research.*
+*Version 1.2, 2026-12-18. Optional companion to `algorithmic_research_strategy_v1_2.md` (STRATEGY). Adapted from Mathematical Research Strategy Evaluation v1.10. Section numbers preserve corresponding references. This file is not required for ordinary research.*
 
-*Version 1.1: consistency corrections and updated cross-references.*
+*Version 1.2: version references updated; see the strategy for the substantive change.*
 
 ## 10.3 Bounded prospective pilot
 

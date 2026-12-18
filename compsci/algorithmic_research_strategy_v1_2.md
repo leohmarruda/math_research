@@ -1,6 +1,8 @@
 # A general strategy for algorithmic research
 
-*Version 1.1, 2026-12-16. Adapted from Mathematical Research Strategy v1.10 (2026-12-13). Companion documents: `algorithmic_research_prompt_v1_1.md`, `algorithmic_project_file_organization_v1_1.md` and the optional `algorithmic_research_strategy_evaluation_v1_1.md`.*
+*Version 1.2, 2026-12-18. Adapted from Mathematical Research Strategy v1.10 (2026-12-13). Companion documents: `algorithmic_research_prompt_v1_2.md`, `algorithmic_project_file_organization_v1_2.md` and the optional `algorithmic_research_strategy_evaluation_v1_2.md`.*
+
+*Version 1.2: adds a conditional human-rating validity check to benchmarking (§6.4).*
 
 *Version 1.1: consistency corrections and updated cross-references.*
 
@@ -219,6 +221,8 @@ A benchmark claim needs a comparison protocol proportionate to its importance. F
 
 **Measurement:** repeat when variability matters; record seeds, order, environment and raw results. Use appropriate summaries and uncertainty, not just the best run. Report denominator, excluded data, timeouts, crashes, wrong answers and censoring. Do not compute a speedup across mismatched success sets without explaining conditioning. For memory, specify peak and measurement scope. Record quality and cost together where needed. Distinguish practical significance from sampling variability; do not demand a statistical test for deterministic exhaustive counts. Claims about a population require justified sampling and analysis assumptions. No extrapolation to unmeasured regimes without an explicit model and caveat.
 
+**Human ratings:** when a benchmark uses people to label or judge outputs, define the target construct and intended use, document rater selection, instructions and blinding where feasible, and check repeatability and disagreement. An automated judge is not an independent human rater. Apply the relevant measurement and human-data rules in the psychology strategy §§4 and 9, alongside the project's approved protocol; do not infer general validity from one rater's consistency.
+
 **Generalization checkpoint:** before expanding the campaign ask which mechanism, tradeoff or regime the results support, which input family challenges it, and which uncertainty remains. If more tests cannot plausibly change the decision, consolidate. Do not equate benchmark wins with asymptotic improvements or broad generality.
 
 ### 6.5 Theoretical resource analysis
@@ -413,7 +417,7 @@ Record evidence and alternatives available at decision time, planned/actual effo
 
 ### 10.3 Optional prospective pilot
 
-See `algorithmic_research_strategy_evaluation_v1_1.md` §10.3. Not a prerequisite for research.
+See `algorithmic_research_strategy_evaluation_v1_2.md` §10.3. Not a prerequisite for research.
 
 ### 10.4 Rule register
 

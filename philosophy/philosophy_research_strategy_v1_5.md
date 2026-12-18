@@ -1,10 +1,12 @@
 # A strategy for analytic philosophy research
 
-Version 1.4 · 16 December 2026
+Version 1.5 · 18 December 2026
+
+*Version 1.5: routes algorithm experiments and studies with human participants to the applicable research-area methods and ethics rules (§3).*
 
 *Version 1.4: what counts as leaving private status (§7), source status for metadata-only sources (§8), the relation to the manuscript review and to model families (§8), and computational studies inside a philosophy project (§3).*
 
-This guide is for an individual researcher or a small team. It covers argument assessment, theory building, exploration, and interpretation of philosophical texts. Its aim is to make the question, contribution, and grounds for each conclusion inspectable. The default procedure fits in §0. The [evaluation companion](philosophy_research_strategy_evaluation_v1_4.md) is optional.
+This guide is for an individual researcher or a small team. It covers argument assessment, theory building, exploration, and interpretation of philosophical texts. Its aim is to make the question, contribution, and grounds for each conclusion inspectable. The default procedure fits in §0. The [evaluation companion](philosophy_research_strategy_evaluation_v1_5.md) is optional.
 
 **Evidence convention.** (+) marks a logically established or source-supported point within its stated scope. (~) marks a plausible judgment or proposal whose support is incomplete. (-) marks a speculative claim. Workflow defaults in this suite are (~), unsourced design choices. Claim labels in §8 concern what the work supports. They are independent of priority, novelty, and review status.
 
@@ -81,7 +83,7 @@ Reserve room for unstructured reading when the question itself is immature. At t
 
 For defeasible reasoning, state what would defeat the inference. For cases, distinguish a stipulated feature, a claimed possibility, and a judgment about a case. A logically inconsistent scenario fails a possibility test. A disputed judgment can still identify the premise on which disagreement turns. Distinguish an argument showing that a conclusion follows from an account of why its premises should be accepted.
 
-A computational or empirical study run inside a philosophy project (for example a model experiment that tests a philosophical hypothesis) follows the algorithmic strategy for its protocol and registration and the compute policy §4–5 for where it runs and what needs approval. The philosophical conclusion then depends on it as an explicit empirical premise (see empirically informed analysis).
+A study run inside a philosophy project follows the methods and approvals appropriate to its design. Algorithm and model experiments follow the [algorithmic strategy](../compsci/algorithmic_research_strategy_v1_2.md) for their protocol and prospective decisions. Studies with human participants, human ratings or psychological constructs also follow the [psychology strategy](../psychology/psychology_research_strategy_v1_2.md) §§4, 6 and 9 for measurement, design, ethics and data governance; an approved project protocol does not waive applicable ethics requirements. All computations follow the compute policy §§4–5 for where they run and what resources need approval. A philosophical conclusion that uses a study states its result, limits and inferential bridge as explicit empirical premises (see empirically informed analysis).
 
 For theory building, record the phenomena, baseline, proposed account, substantive payoff, strongest rival, and revision trigger. Use scope, coherence, explanatory gain, and costs appropriate to the project. For exploration, define a search or comparison that can reveal structure even when the result is unknown. Record selected or generated cases as such.
 
@@ -261,7 +263,7 @@ Read the opening and conclusion together. Can a reader state the question, the s
 
 Keep the smallest reusable artifact for the outcome. A critique needs the target, exact defect, and scope. A subsumed proposal needs the comparison and any distinct contribution. An interpretive result needs locators and competing readings. A new conceptual distinction needs the cases or arguments it changes. An inconclusive probe needs the question, checked terrain, missing evidence, and useful reentry condition. The original effort is not a reason to generate a publication.
 
-For workflow evaluation, use the [evaluation companion](philosophy_research_strategy_evaluation_v1_4.md). A successful project and an effective allocation rule are different claims.
+For workflow evaluation, use the [evaluation companion](philosophy_research_strategy_evaluation_v1_5.md). A successful project and an effective allocation rule are different claims.
 
 ## 11. Minimal templates
 
@@ -301,6 +303,6 @@ Reviewer or tool / date:
 
 ## 12. Companion documents
 
-- [Operating prompt](philosophy_research_prompt_v1_4.md)
-- [Project file organization](philosophy_project_file_organization_v1_4.md)
-- [Evaluation protocol](philosophy_research_strategy_evaluation_v1_4.md)
+- [Operating prompt](philosophy_research_prompt_v1_5.md)
+- [Project file organization](philosophy_project_file_organization_v1_5.md)
+- [Evaluation protocol](philosophy_research_strategy_evaluation_v1_5.md)
